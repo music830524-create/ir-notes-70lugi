@@ -4921,9 +4921,9 @@
    "held": true,
    "has_video": true,
    "has_slides": true,
-   "transcript_status": "manual",
-   "detail": null,
-   "summarized": false
+   "transcript_status": "done",
+   "detail": "detail/3596-20261126.json",
+   "summarized": true
   },
   {
    "id": "3532-20261126",
@@ -5235,7 +5235,7 @@
    "held": true,
    "has_video": true,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "pending",
    "detail": null,
    "summarized": false
   },
