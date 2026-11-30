@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T16:58:00+00:00",
+ "generated_at": "2026-11-30T00:21:04+00:00",
  "sources": [
   "TWSE WebPro 影音 categoryId 148/101 的 mp4，170 為站外連結",
   "MOPS 法人說明會公告 (t100sb02_1，行事曆與簡報，不含影片)"
@@ -4912,8 +4912,7 @@
     "url": "https://www.arcadyan.com/zh-hant/investor/investor-conference/",
     "kind": "offsite",
     "source": "twse_vod",
-    "offsite": true,
-    "resolved_mp4": "https://www.arcadyan.com/media/investor/investor-conference/2026/%E6%99%BA%E6%98%93%E6%B3%95%E8%AA%AA%E6%9C%83%E5%BD%B1%E9%9F%B3%E6%AA%94_20261126.mp4"
+    "offsite": true
    },
    "website": "https://www.arcadyan.com/zh-hant/investor/investor-conference/",
    "in_mops": true,
@@ -5226,8 +5225,7 @@
     "url": "https://www.dachan.com/conference",
     "kind": "offsite",
     "source": "twse_vod",
-    "offsite": true,
-    "resolved_mp4": "https://www.dachan.com/files/投資/法說會/20261126法說會1210大成 第三季財報線上法說會-20261126 0716-2.mp4"
+    "offsite": true
    },
    "website": "https://www.dachan.com/conference",
    "in_mops": true,
