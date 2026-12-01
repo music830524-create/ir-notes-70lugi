@@ -1,10 +1,1436 @@
 {
- "generated_at": "2026-11-30T11:42:28+00:00",
+ "generated_at": "2026-12-01T02:16:30+00:00",
  "sources": [
   "TWSE WebPro 影音 categoryId 148/101 的 mp4，170 為站外連結",
   "MOPS 法人說明會公告 (t100sb02_1，行事曆與簡報，不含影片)"
  ],
  "conferences": [
+  {
+   "id": "6122-20261223",
+   "code": "6122",
+   "name": "擎邦",
+   "date": "2026-12-23",
+   "time": "15:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "線上法說會",
+   "mops_summary": "公司簡介及營運概況說明",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.kpec.com.tw/?q=tw/investor/t23",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "3379-20261221",
+   "code": "3379",
+   "name": "彬台",
+   "date": "2026-12-21",
+   "time": "15:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "線上法說會",
+   "mops_summary": "公司簡介及營運概況說明",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6785-20261217",
+   "code": "6785",
+   "name": "昱展新藥",
+   "date": "2026-12-17",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "台灣文創訓練中心-台北松江1館(台北市中山區松江路131號7樓之1 751室)",
+   "mops_summary": "說明本公司營運概況",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://alarpharm.com",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "1595-20261215",
+   "code": "1595",
+   "name": "川寶",
+   "date": "2026-12-15",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "福邦證券",
+   "host_source": "mops_summary",
+   "place": "台北市忠孝西路一段6號7樓(福邦證券股份有限公司)",
+   "mops_summary": "受邀參加福邦證券舉辦法人說明會，就本公司已公開之財務業務資訊作說明。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.cbtech.com.tw/web/investor/conference.jsp?lang=tw",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "8299-20261215",
+   "code": "8299",
+   "name": "群聯",
+   "date": "2026-12-15",
+   "time": "13:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "永豐證券",
+   "host_source": "mops_summary",
+   "place": "受邀參加Mega永豐證券安排之實體會議",
+   "mops_summary": "本公司受邀參加Mega永豐證券舉辦之投資論壇，說明營運績效等。",
+   "slides": {
+    "zh": "https://mopsov.twse.com.tw/nas/STR/829920261106M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/829920261106E001.pdf"
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.phison.com/investor-relations",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": true,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "8409-20261210",
+   "code": "8409",
+   "name": "商之器",
+   "date": "2026-12-10",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "華南永昌綜合證券(台北市民生東路4段54號4樓)",
+   "mops_summary": "公司營運及財務資料說明",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "3363-20261210",
+   "code": "3363",
+   "name": "上詮",
+   "date": "2026-12-10",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "永豐金證券",
+   "host_source": "mops_summary",
+   "place": "台北晶華酒店4樓",
+   "mops_summary": "本公司受邀參加永豐金證券2026Q4產業投資論壇，會中說明本公司營運概況及經營績效。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "3178-20261210",
+   "code": "3178",
+   "name": "公準",
+   "date": "2026-12-10",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "第一金證券",
+   "host_source": "mops_summary",
+   "place": "第一金證券大樓(台北市長安東路一段22號7樓)",
+   "mops_summary": "本公司受邀參加第一金證券舉辦之法人說明會，說明本公司簡介與經營成果",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "7716-20261210",
+   "code": "7716",
+   "name": "昱臺國際",
+   "date": "2026-12-10",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "中信證券",
+   "host_source": "mops_summary",
+   "place": "線上法說會",
+   "mops_summary": "本公司受邀參加中信證券舉辦之線上法人說明會",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.iti-international.com/esg_investor_conference.aspx",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6578-20261210",
+   "code": "6578",
+   "name": "達邦蛋白",
+   "date": "2026-12-10",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "玉山證券",
+   "host_source": "mops_summary",
+   "place": "線上法說會",
+   "mops_summary": "本公司受邀參加玉山證券於115年12月10日舉辦之法人說明會，向各位投資先進說明公司營運成果",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "4153-20261209",
+   "code": "4153",
+   "name": "鈺緯",
+   "date": "2026-12-09",
+   "time": "15:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "福邦證券",
+   "host_source": "mops_summary",
+   "place": "線上會議",
+   "mops_summary": "本公司受邀參加福邦證券舉辦之線上法人說明會，說明公司之營 運概況。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.diva.com.tw/zh-tw/investor/earnings-call/earnings-call/",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6922-20261208",
+   "code": "6922",
+   "name": "宸曜",
+   "date": "2026-12-08",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "凱基證券總公司(台北市中山區明水路700號)",
+   "mops_summary": "公司概況及未來發展",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.neousys-tech.com/tw/investor-relations/info/investor-conference",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6275-20261208",
+   "code": "6275",
+   "name": "元山",
+   "date": "2026-12-08",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "宏遠證券",
+   "host_source": "mops_summary",
+   "place": "台北市大安區信義路四段236號7樓",
+   "mops_summary": "本公司受邀參加宏遠證券於115年12月8日所舉辦之法人說明會",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "8111-20261208",
+   "code": "8111",
+   "name": "立碁",
+   "date": "2026-12-08",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "元大證券",
+   "host_source": "mops_summary",
+   "place": "線上法說會",
+   "mops_summary": "本公司受邀參加元大證券舉辦之線上法說會，報告本公司營運狀況",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://tinyurl.com/bvkvw7j3",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "4116-20261207",
+   "code": "4116",
+   "name": "明基醫",
+   "date": "2026-12-07",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "台新證券",
+   "host_source": "mops_summary",
+   "place": "視訊系統：WebexMeeting",
+   "mops_summary": "本公司受邀參加台新綜合證券舉辦之線上法人說明會藉此活動讓法人及投資者更瞭解公司營運成果及未來發展。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.benqmedicaltech.com/msg/message-%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83-125.html",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "3609-20261207",
+   "code": "3609",
+   "name": "三一東林",
+   "date": "2026-12-07",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "兆豐證券",
+   "host_source": "mops_summary",
+   "place": "台北市忠孝東路二段95號13樓1301會議室",
+   "mops_summary": "本公司受邀參加兆豐證券舉辦之法人說明會，說明本公司營運概況。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://31hep.ai/ir",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6510-20261204",
+   "code": "6510",
+   "name": "精測",
+   "date": "2026-12-04",
+   "time": "15:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "中國信託證券",
+   "host_source": "mops_summary",
+   "place": "W Taipei",
+   "mops_summary": "本公司受邀參加中國信託證券舉辦之「第四季前瞻論壇」，會中就本公司10/28法說會已公開之財務數字、經營績效等相關資訊進行說明。",
+   "slides": {
+    "zh": "https://mopsov.twse.com.tw/nas/STR/651020261102M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/651020261102E001.pdf"
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": true,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "8937-20261204",
+   "code": "8937",
+   "name": "合騏*",
+   "date": "2026-12-04",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "福邦證券",
+   "host_source": "mops_summary",
+   "place": "線上法說會",
+   "mops_summary": "本公司受邀參加福邦證券舉辦之線上法說會，報告本公司營運狀況。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6762-20261204",
+   "code": "6762",
+   "name": "達亞",
+   "date": "2026-12-04",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "台新證券",
+   "host_source": "mops_summary",
+   "place": "台北市大安區敦化南路二段97號11樓【敦南摩天大樓11F教育訓練室】",
+   "mops_summary": "一、本公司受邀參加台新綜合證券舉辦之法人說明會。 二、有意參加者，請於115年12月4日（五）中午前報名完成。 三、報名網址：https://www.tssco.com.tw/earnings_call_registrations_settings/earnings_call_registrations_settings/478",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6703-20261204",
+   "code": "6703",
+   "name": "軒郁",
+   "date": "2026-12-04",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "台北國泰萬怡酒店 荷花、茶花廳 (台北市中山區民生東路三段6號)",
+   "mops_summary": "說明本公司2026年第三季財務業務概況及未來展望",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.shinybrands.com/%e8%b2%a1%e5%8b%99%e5%b0%88%e5%8d%80_%e6%b3%95%e8%aa%aa%e6%9c%83/",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6140-20261204",
+   "code": "6140",
+   "name": "訊達電腦",
+   "date": "2026-12-04",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "群益金鼎證券",
+   "host_source": "mops_summary",
+   "place": "視訊會議",
+   "mops_summary": "本公司受邀參加群益金鼎證券舉辦之法人說明會，以本公司115年度第三季財報內容為主。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6728-20261203",
+   "code": "6728",
+   "name": "上洋",
+   "date": "2026-12-03",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "統一證券",
+   "host_source": "mops_summary",
+   "place": "台北市松山區東興路8號B2(統一證券總公司B203會議室)",
+   "mops_summary": "本公司受邀參加統一證券舉辦之法人說明會，說明本公司營運概況及未來展望。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.upyoung.com.tw/portal_c2_cnt.php?owner_num=c2_69596&button_num=c2&folder_id=4976#go2",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "3672-20261203",
+   "code": "3672",
+   "name": "康聯訊",
+   "date": "2026-12-03",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "國票證券",
+   "host_source": "mops_summary",
+   "place": "線上法說會",
+   "mops_summary": "本公司受邀參加國票綜合證券舉辦之線上法人說明會。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.ctsystem.com/en/investors/investor-conference/",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6291-20261203",
+   "code": "6291",
+   "name": "沛亨",
+   "date": "2026-12-03",
+   "time": "13:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "國泰證券",
+   "host_source": "mops_summary",
+   "place": "台北君悅酒店3樓會議廳(台北市信義區松壽路2號)",
+   "mops_summary": "本公司受邀參加國泰證券舉辦之「2026第四季產業論壇」，說明本公司營運概況。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.analog.com.tw/investors_C_05.aspx",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6223-20261203",
+   "code": "6223",
+   "name": "旺矽",
+   "date": "2026-12-03",
+   "time": "09:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "國泰證券",
+   "host_source": "mops_summary",
+   "place": "台北君悅酒店",
+   "mops_summary": "本公司受邀參加國泰證券2026年第四季論壇，說明本公司簡介與營運概況。",
+   "slides": {
+    "zh": "https://mopsov.twse.com.tw/nas/STR/622320261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/622320261130E001.pdf"
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.mpi.com.tw",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": true,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "5903-20261202",
+   "code": "5903",
+   "name": "全家",
+   "date": "2026-12-02",
+   "time": "16:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "線上法說會",
+   "mops_summary": "本公司受邀參加 CGSI 舉辦之2026 Regional Consumer Conference，說明本公司營運狀況。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.family.com.tw/Web_EnterPrise/page/conference.aspx",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6925-20261202",
+   "code": "6925",
+   "name": "意藍",
+   "date": "2026-12-02",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "凱基證券",
+   "host_source": "mops_summary",
+   "place": "KGI凱基證券總部大樓(台北市明水路700號)",
+   "mops_summary": "本公司受邀參加凱基證券舉辦之法人說明會。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.eland.com.tw/investor-events/",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "3512-20261202",
+   "code": "3512",
+   "name": "皇龍",
+   "date": "2026-12-02",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "台新證券",
+   "host_source": "mops_summary",
+   "place": "台北市中山區建國北路一段96號13樓大會議室",
+   "mops_summary": "本公司受邀參加台新綜合證券舉辦之法人說明會",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "3232-20261202",
+   "code": "3232",
+   "name": "昱捷",
+   "date": "2026-12-02",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "福邦證券",
+   "host_source": "mops_summary",
+   "place": "Webex線上會議",
+   "mops_summary": "本公司受邀參加福邦證券舉辦之法人說明會，說明115年第三季營運成果及未來營運展望。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "8299-20261202",
+   "code": "8299",
+   "name": "群聯",
+   "date": "2026-12-02",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "統一證券",
+   "host_source": "mops_summary",
+   "place": "受邀參加President統一證券安排之實體會議",
+   "mops_summary": "本公司受邀參加President統一證券舉辦之投資論壇，說明營運績效等。",
+   "slides": {
+    "zh": "https://mopsov.twse.com.tw/nas/STR/829920261106M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/829920261106E001.pdf"
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.phison.com/investor-relations",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": true,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "4442-20261202",
+   "code": "4442",
+   "name": "竣邦-KY",
+   "date": "2026-12-02",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "群益金鼎證券",
+   "host_source": "mops_summary",
+   "place": "群益金鼎證券15樓會議室 (地址：台北市松山區民生東路三段156號)",
+   "mops_summary": "本公司受邀參加群益金鼎證券舉辦之法人說明會， 說明本公司115年第三季營運概況及未來展望。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.jb-group.com.tw/投資人活動及簡報",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "2221-20261202",
+   "code": "2221",
+   "name": "大甲",
+   "date": "2026-12-02",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "統一證券",
+   "host_source": "mops_summary",
+   "place": "台北君悅酒店 / 台北市信義區松壽路2號3樓",
+   "mops_summary": "本公司受邀參加統一證券2026Q4全球展望冬季投資論壇，說明本公司營運概況。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.yhmco.com.tw/news/hot-news.php",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6417-20261202",
+   "code": "6417",
+   "name": "韋僑",
+   "date": "2026-12-02",
+   "time": "11:15",
+   "market": "上櫃",
+   "industry": null,
+   "host": "統一證券",
+   "host_source": "mops_summary",
+   "place": "台北君悅酒店3F (台北市信義區松壽路2號)",
+   "mops_summary": "本公司受邀參加統一證券舉辦之法人說明會，說明 本公司產業及營運概況。",
+   "slides": {
+    "zh": "https://mopsov.twse.com.tw/nas/STR/641720261111M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/641720261111E001.pdf"
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.sag.com.tw/corporate-information-session/",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": true,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "5904-20261202",
+   "code": "5904",
+   "name": "寶雅*",
+   "date": "2026-12-02",
+   "time": "11:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "線上會議",
+   "mops_summary": "公告本公司受邀參加CGS International舉辦之「CGSI’s 5th Regional Consumer Conference 2026」，說明本公司之營運概況",
+   "slides": {
+    "zh": "https://mopsov.twse.com.tw/nas/STR/590420261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/590420261130E001.pdf"
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": true,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "8086-20261202",
+   "code": "8086",
+   "name": "宏捷科",
+   "date": "2026-12-02",
+   "time": "10:50",
+   "market": "上櫃",
+   "industry": null,
+   "host": "元大證券",
+   "host_source": "mops_summary",
+   "place": "台北晶華酒店4F(台北市中山北路二段39巷3號4樓)",
+   "mops_summary": "本公司受邀參加2026年元大證券第四季投資論壇",
+   "slides": {
+    "zh": "https://mopsov.twse.com.tw/nas/STR/808620261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/808620261130E001.pdf"
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.awsc.com.tw/fina.aspx?Lang=Chinese",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": true,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "8066-20261201",
+   "code": "8066",
+   "name": "來思達",
+   "date": "2026-12-01",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "康和證券",
+   "host_source": "mops_summary",
+   "place": "線上法說會",
+   "mops_summary": "本公司受邀參加康和綜合證券舉辦之法人說明會",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.lifestyle-global.com/download/category/investor-corporation",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": true,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6881-20261201",
+   "code": "6881",
+   "name": "潤德",
+   "date": "2026-12-01",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "統一證券",
+   "host_source": "mops_summary",
+   "place": "統一證券大樓13樓會議室 台北市松山區東興路8號13樓",
+   "mops_summary": "本公司受邀參加統一證券舉辦之法人說明會，會中就本公司115年第3季已公開之財務數字、經營績效等相關資訊進行說明。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://rd.ruentex.com.tw/zh/financial-information/investors-conference",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": true,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "3073-20261201",
+   "code": "3073",
+   "name": "天方能源",
+   "date": "2026-12-01",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "兆豐證券",
+   "host_source": "mops_summary",
+   "place": "線上法人說明會",
+   "mops_summary": "本公司受邀參加兆豐證券舉辦之線上法人說明會",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://tpenergy.com.tw/#/stakeholders",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": true,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "8450-20261201",
+   "code": "8450",
+   "name": "霹靂",
+   "date": "2026-12-01",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "中信證券",
+   "host_source": "mops_summary",
+   "place": "線上法人說明會",
+   "mops_summary": "本公司受邀參加中信證券線上法人說明會，說明本公 司營運狀況及經營績效",
+   "slides": {
+    "zh": "https://mopsov.twse.com.tw/nas/STR/845020261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/845020261130E001.pdf"
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.pili.com.tw/investor.php?id=21&lang=",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": true,
+   "has_video": false,
+   "has_slides": true,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "7977-20261201",
+   "code": "7977",
+   "name": "亞洲準譯",
+   "date": "2026-12-01",
+   "time": "14:00",
+   "market": "公開發行",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "台北君悅酒店三樓凱悅廳二區（台北市信義區松壽路2號3樓）",
+   "mops_summary": "本公司召開興櫃前法人說明會，說明本公司營運概況與未來展望。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": true,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "7811-20261201",
+   "code": "7811",
+   "name": "民盛",
+   "date": "2026-12-01",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "台新證券",
+   "host_source": "mops_summary",
+   "place": "【台證大樓B1福爾摩沙廳】台北市中山區建國北路一段96號B1",
+   "mops_summary": "本公司受邀參加台新證券舉辦之法人說明會，說明本公司之營運狀況",
+   "slides": {
+    "zh": "https://mopsov.twse.com.tw/nas/STR/781120261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/781120261130E001.pdf"
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": true,
+   "has_video": false,
+   "has_slides": true,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "7584-20261201",
+   "code": "7584",
+   "name": "樂意",
+   "date": "2026-12-01",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "台新證券",
+   "host_source": "mops_summary",
+   "place": "台北市大安區敦化南路二段97號19樓(台新證券會議室)",
+   "mops_summary": "本公司受邀參加台新證券舉辦之法人說明會，說明公司營運概況及展望。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://landing.mangot5.com/template/ir_company/ir_2024/index.html",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": true,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6904-20261201",
+   "code": "6904",
+   "name": "伯鑫",
+   "date": "2026-12-01",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "台新證券",
+   "host_source": "mops_summary",
+   "place": "台證大樓B1福爾摩沙廳(台北市中山區建國北路一段96號B1)",
+   "mops_summary": "本公司受邀參加台新綜合證券舉辦之聯合法人說明會，說明本公司之營運成果及未來展望。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.proxene.com.tw/zh_TW/investor-conference",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": true,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "5312-20261201",
+   "code": "5312",
+   "name": "寶島科",
+   "date": "2026-12-01",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "台新證券",
+   "host_source": "mops_summary",
+   "place": "台北市中山區建國北路一段96號13樓",
+   "mops_summary": "本公司受邀參加台新綜合證券舉辦之法人說明會",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.formosa-optical.com.tw/include/index.php?Page=6-J",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": true,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "4171-20261201",
+   "code": "4171",
+   "name": "瑞基",
+   "date": "2026-12-01",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "第一金證券",
+   "host_source": "mops_summary",
+   "place": "線上法說會",
+   "mops_summary": "本公司受邀參加第一金證券舉辦之法人說明會，於線上會議說明本公司產業狀況及發展趨勢。 註冊報名連結：https://firstsec.webex.com/weblink/register/ra91dac7485d5e34f6a3cb34d6412485c",
+   "slides": {
+    "zh": "https://mopsov.twse.com.tw/nas/STR/417120261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/417120261130E001.pdf"
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": true,
+   "has_video": false,
+   "has_slides": true,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "3236-20261201",
+   "code": "3236",
+   "name": "千如",
+   "date": "2026-12-01",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "千如電機工業股份有限公司二廠 桃園市楊梅區環東路298巷98號",
+   "mops_summary": "本公司產品概述、財務績效及市場展望與機會",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": true,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
   {
    "id": "4903-20261130",
    "code": "4903",
@@ -12,7 +1438,7 @@
    "date": "2026-11-30",
    "time": "16:00",
    "market": "上櫃",
-   "industry": null,
+   "industry": "通信網路業",
    "host": "台新證券",
    "host_source": "mops_summary",
    "place": "線上法人說明會",
@@ -22,17 +1448,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/490320261130E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://youtu.be/rpDOloPBN_c",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.ufoc.com.tw/investor/page/7",
-   "in_mops": true,
-   "in_twse_vod": false,
+   "in_mops": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -74,7 +1501,7 @@
    "date": "2026-11-30",
    "time": "15:40",
    "market": "上櫃",
-   "industry": null,
+   "industry": "半導體業",
    "host": null,
    "host_source": null,
    "place": "台北花園大酒店2樓國際廳(臺北市中正區中華路二段1號2樓)",
@@ -84,17 +1511,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/773420261126E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.youtube.com/watch?v=IjGIMLUZ5ac",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": null,
-   "in_mops": true,
-   "in_twse_vod": false,
+   "in_mops": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -105,7 +1533,7 @@
    "date": "2026-11-30",
    "time": "15:00",
    "market": "上櫃",
-   "industry": null,
+   "industry": "半導體業",
    "host": "福邦證券",
    "host_source": "mops_summary",
    "place": "線上法說會",
@@ -115,17 +1543,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/623320261130E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.prolific.com.tw/投資人訊息/股東專區/",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.prolific.com.tw",
-   "in_mops": true,
-   "in_twse_vod": false,
+   "in_mops": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -142,8 +1571,8 @@
    "place": "線上法人說明會",
    "mops_summary": "本公司受統一證券邀請舉辦公開法人說明會",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/410420261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/410420261130E001.pdf"
    },
    "video": {
     "url": "https://irconference.twse.com.tw/4104_35_20261130_ch.mp4",
@@ -151,11 +1580,11 @@
     "source": "twse_vod"
    },
    "website": null,
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/4104-20261130.json",
    "summarized": true
@@ -167,7 +1596,7 @@
    "date": "2026-11-30",
    "time": "15:00",
    "market": "上櫃",
-   "industry": null,
+   "industry": "資訊服務業",
    "host": null,
    "host_source": null,
    "place": "線上法說會",
@@ -177,17 +1606,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/315820261130E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://youtu.be/84NpXQlc0bY",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.sysjust.com.tw/InvestorRelations/EarningsConference.aspx",
-   "in_mops": true,
-   "in_twse_vod": false,
+   "in_mops": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -198,27 +1628,28 @@
    "date": "2026-11-30",
    "time": "15:00",
    "market": "上市",
-   "industry": null,
+   "industry": "金融保險業",
    "host": null,
    "host_source": null,
    "place": "中文實體(總行大樓)；中英文線上同步",
    "mops_summary": "公布115年度第三季營運概況",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/289120261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/289120261130E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://ir.ctbcholding.com/c/events",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://ir.ctbcholding.com/c/events",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
-   "has_slides": false,
-   "transcript_status": "none",
+   "has_video": true,
+   "has_slides": true,
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -229,7 +1660,7 @@
    "date": "2026-11-30",
    "time": "14:50",
    "market": "上櫃",
-   "industry": null,
+   "industry": "半導體業",
    "host": null,
    "host_source": null,
    "place": "台北花園大酒店2樓國際廳",
@@ -239,17 +1670,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/313120261127E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.youtube.com/watch?v=swXhSPr5l9I",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": null,
-   "in_mops": true,
-   "in_twse_vod": false,
+   "in_mops": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -291,27 +1723,27 @@
    "date": "2026-11-30",
    "time": "14:30",
    "market": "上市",
-   "industry": null,
+   "industry": "居家生活",
    "host": "統一證券",
    "host_source": "mops_summary",
    "place": "台北市松山區復興北路99號15樓(犇亞會議中心15F)",
    "mops_summary": "本公司受邀參加統一綜合證券(股)公司所舉辦之法人說明會，說明本公司2026年第3季營業成果及未來營運展望。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/667120261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/667120261130E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://irconference.twse.com.tw/6671_20_20261130_ch.mp4",
+    "kind": "mp4",
+    "source": "twse_vod"
    },
    "website": "https://sannenggroup.com/investors-2/shareholders/",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
-   "has_slides": false,
-   "transcript_status": "none",
+   "has_video": true,
+   "has_slides": true,
+   "transcript_status": "pending",
    "detail": null,
    "summarized": false
   },
@@ -322,7 +1754,7 @@
    "date": "2026-11-30",
    "time": "14:30",
    "market": "上市",
-   "industry": null,
+   "industry": "油電燃氣業",
    "host": "國票證券",
    "host_source": "mops_summary",
    "place": "國票證券(台北市南京東路五段188號)",
@@ -332,17 +1764,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/650520261123E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.fpcc.com.tw/tw/ir/material-information",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.fpcc.com.tw/tw/ir/material-information",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -368,7 +1801,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.efctw.com/",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -399,7 +1832,7 @@
     "source": "twse_vod"
    },
    "website": null,
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -415,7 +1848,7 @@
    "date": "2026-11-30",
    "time": "14:30",
    "market": "上櫃",
-   "industry": null,
+   "industry": "光電業",
    "host": "凱基證券",
    "host_source": "mops_summary",
    "place": "線上法人說明會。",
@@ -425,17 +1858,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/623420261130E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://irconference.twse.com.tw/6234_5_20261130_ch.mp4",
+    "kind": "mp4",
+    "source": "twse_vod"
    },
    "website": null,
-   "in_mops": true,
-   "in_twse_vod": false,
+   "in_mops": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "pending",
    "detail": null,
    "summarized": false
   },
@@ -461,7 +1894,7 @@
     "source": "twse_vod"
    },
    "website": null,
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -483,8 +1916,8 @@
    "place": "網路，連結網址詳如本公司投資人關係專區項下活動訊息。",
    "mops_summary": "公佈本公司2026年第3季營運及財務概況",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/588020261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/588020261130E001.pdf"
    },
    "video": {
     "url": null,
@@ -496,7 +1929,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -508,27 +1941,28 @@
    "date": "2026-11-30",
    "time": "14:30",
    "market": "上市",
-   "industry": null,
+   "industry": "汽車工業",
    "host": "宏遠證券",
    "host_source": "mops_summary",
    "place": "宏遠證券703會議室(臺北市信義區四段236號7樓)",
    "mops_summary": "本公司受邀參加宏遠證券舉辦之法人說明會。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/456920261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/456920261130E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.youtube.com/watch?v=vDkbn554nhg",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://sixxontech.com/zh-hant/",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
-   "has_slides": false,
-   "transcript_status": "none",
+   "has_video": true,
+   "has_slides": true,
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -554,7 +1988,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.cheer-time.com.tw/index.php?view=news&g=14&d=43",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -576,8 +2010,8 @@
    "place": "線上法說會",
    "mops_summary": "公司營運概況說明",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/294520261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/294520261130E001.pdf"
    },
    "video": {
     "url": "https://irconference.twse.com.tw/2945_21_20261130_ch.mp4",
@@ -585,11 +2019,11 @@
     "source": "twse_vod"
    },
    "website": "https://www.simplemartretail.com",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/2945-20261130.json",
    "summarized": true
@@ -616,7 +2050,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.jean.com.tw/page/invest-shareholders-report",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -638,8 +2072,8 @@
    "place": "台北市信義區信義路5段7號1樓(臺灣證券交易所資訊展示中心)",
    "mops_summary": "公司營運介紹及說明",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/235520261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/235520261130E001.pdf"
    },
    "video": {
     "url": null,
@@ -651,7 +2085,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -663,27 +2097,29 @@
    "date": "2026-11-30",
    "time": "14:30",
    "market": "上市",
-   "industry": null,
+   "industry": "其他",
    "host": null,
    "host_source": null,
    "place": "台北市忠孝東路二段95號13樓(1301會議室)",
    "mops_summary": "115年第三季營運成果及未來發展",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/234820261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/234820261130E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.hiyes-group.com.tw/homeInvestor_news01.aspx?#top_1",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true,
+    "resolved_mp4": "https://www.hiyes-group.com.tw/\\upload\\法說會20261130影音檔.mp4"
    },
    "website": null,
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
-   "has_slides": false,
-   "transcript_status": "none",
+   "has_video": true,
+   "has_slides": true,
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -694,7 +2130,7 @@
    "date": "2026-11-30",
    "time": "14:30",
    "market": "上櫃",
-   "industry": null,
+   "industry": "電子零組件業",
    "host": "群益金鼎證券",
    "host_source": "mops_summary",
    "place": "台北市松山區民生東路三段156號11F(群益金鼎證券)",
@@ -704,17 +2140,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/181520261130E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.youtube.com/watch?v=vZ2aD0GjwiE",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.ffg.com.tw/115Q3.asp",
-   "in_mops": true,
-   "in_twse_vod": false,
+   "in_mops": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -725,7 +2162,7 @@
    "date": "2026-11-30",
    "time": "14:30",
    "market": "上櫃",
-   "industry": null,
+   "industry": "電機機械",
    "host": "統一證券",
    "host_source": "mops_summary",
    "place": "犇亞會議中心15樓(台北市松山區復興北路99號15樓)",
@@ -735,17 +2172,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/158020261130E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://youtu.be/evSP5Ps6vpQ",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.sinmag.com.tw/msg/message-法人說明會-274.html",
-   "in_mops": true,
-   "in_twse_vod": false,
+   "in_mops": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -756,7 +2194,7 @@
    "date": "2026-11-30",
    "time": "14:30",
    "market": "上櫃",
-   "industry": null,
+   "industry": "食品工業",
    "host": "統一證券",
    "host_source": "mops_summary",
    "place": "台北市松山區復興北路99號15樓(犇亞會議中心15F)",
@@ -766,17 +2204,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/126420261130E002.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.youtube.com/watch?v=PHFD_7xmpqQ",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.tehmag.com.tw/investors.php?NO=1&sNO=1",
-   "in_mops": true,
-   "in_twse_vod": false,
+   "in_mops": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -824,8 +2263,8 @@
    "place": "線上法說會:WebexMeeting",
    "mops_summary": "公告本公司受邀參加台新綜合證券舉辦之線上法人說明會，進行公司簡介及營運狀況說明。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/528320261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/528320261130E001.pdf"
    },
    "video": {
     "url": "https://irconference.twse.com.tw/5283_9_20261130_ch.mp4",
@@ -833,11 +2272,11 @@
     "source": "twse_vod"
    },
    "website": "https://www.heran.com.tw/ir?section=analyst",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "pending",
    "detail": null,
    "summarized": false
@@ -864,7 +2303,7 @@
     "source": "twse_vod"
    },
    "website": null,
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -942,27 +2381,27 @@
    "date": "2026-11-30",
    "time": "14:00",
    "market": "上市",
-   "industry": null,
+   "industry": "半導體業",
    "host": "統一證券",
    "host_source": "mops_summary",
    "place": "線上法人說明會",
    "mops_summary": "本公司受邀參加統一證券舉辦之線上法人說明會，主要內容為公司營運概況",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/313520261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/313520261130E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://irconference.twse.com.tw/3135_4_20261130_ch.mp4",
+    "kind": "mp4",
+    "source": "twse_vod"
    },
    "website": "https://www.goldkey.com.tw/investor_tw_4.php",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
-   "has_slides": false,
-   "transcript_status": "none",
+   "has_video": true,
+   "has_slides": true,
+   "transcript_status": "pending",
    "detail": null,
    "summarized": false
   },
@@ -973,27 +2412,28 @@
    "date": "2026-11-30",
    "time": "14:00",
    "market": "上市",
-   "industry": null,
+   "industry": "貿易百貨",
    "host": null,
    "host_source": null,
    "place": "線上法說會",
    "mops_summary": "公司業務及營運概況說明",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/290620261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/290620261130E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.youtube.com/live/aaHeQw3za-8",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.collins.com.tw",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
-   "has_slides": false,
-   "transcript_status": "none",
+   "has_video": true,
+   "has_slides": true,
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -1010,8 +2450,8 @@
    "place": "線上法人說明會",
    "mops_summary": "本公司受邀參加兆豐證券舉辦之線上法人說明會",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/236920261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/236920261130E001.pdf"
    },
    "video": {
     "url": "https://irconference.twse.com.tw/2369_10_20261130_ch.mp4",
@@ -1019,11 +2459,11 @@
     "source": "twse_vod"
    },
    "website": null,
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "pending",
    "detail": null,
    "summarized": false
@@ -1050,7 +2490,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.cowealthholding.com/",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1082,7 +2522,7 @@
     "offsite": true
    },
    "website": "https://www.ymc.com.tw/index.php?action=investor&cid=1&id=2",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1114,7 +2554,7 @@
     "offsite": true
    },
    "website": "https://www.tsholdings.com.tw/tsh/",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1269,7 +2709,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.lealeagroup.com.tw/project-detail/lp29/?preview=1",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1301,7 +2741,7 @@
     "offsite": true
    },
    "website": "https://inv.npcgas.com.tw/html/investors/15.aspx",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1333,7 +2773,7 @@
     "offsite": true
    },
    "website": "https://www.kc-uppertech.com/invest-corporate.html",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1365,7 +2805,7 @@
     "offsite": true
    },
    "website": null,
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1396,7 +2836,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.emtgroup.com.tw/",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1428,7 +2868,7 @@
     "offsite": true
    },
    "website": "https://tw.wellell.com/zh-tw/investor-area/b382f6306a5d49d18acdfff0d9882ab1?filter-year=108",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1459,7 +2899,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.fit-holding.com/",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1522,7 +2962,7 @@
     "offsite": true
    },
    "website": "https://www.abocom.com.tw/",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1554,7 +2994,7 @@
     "offsite": true
    },
    "website": "https://www.accton.com/tw/investor-conference/",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1585,7 +3025,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.luxe.com.tw/tw/investors/4/2",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1616,7 +3056,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.yeouyih.com.tw/legal-person-briefing-area",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1678,7 +3118,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.taiflex.com.tw/Home",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1740,7 +3180,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.qingsong.com.tw/investor/shareholder/6761170e61ede",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1771,7 +3211,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.sintrones.com.tw/InvestorRelations/important-announcement-corporate-briefing/",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1803,7 +3243,7 @@
     "offsite": true
    },
    "website": "https://www.cas-well.com/about/investors/investor-conference/",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1834,7 +3274,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.likangbio.com/",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1865,7 +3305,7 @@
     "source": "twse_vod"
    },
    "website": "https://ir.scanteak.com.tw/",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1896,7 +3336,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.raku-tec.com.tw/general-7",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1928,7 +3368,7 @@
     "offsite": true
    },
    "website": "https://www.gigasolar.com.tw/",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1960,7 +3400,7 @@
     "offsite": true
    },
    "website": "https://www.scientech.com.tw/zh-hant/Investor/Shareholder/InvestorConference",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -1991,7 +3431,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.ggalactica.com/investors_tw.php?id=13",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2022,7 +3462,7 @@
     "source": "twse_vod"
    },
    "website": null,
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2054,7 +3494,7 @@
     "offsite": true
    },
    "website": "https://fis.com.tw/finance-doc/corporate-information/",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2080,12 +3520,12 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/231320261127E001.pdf"
    },
    "video": {
-    "url": "https://irconference.twse.com.tw/2313_43_20261127_en.mp4",
+    "url": "https://irconference.twse.com.tw/2313_43_20261127_ch.mp4",
     "kind": "mp4",
     "source": "twse_vod"
    },
    "website": "https://www.compeq.com.tw/accomplishments01_4_2.php",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2116,7 +3556,7 @@
     "source": "twse_vod"
    },
    "website": null,
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2147,7 +3587,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.cwco.com.tw/",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2178,7 +3618,7 @@
     "source": "twse_vod"
    },
    "website": null,
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2209,7 +3649,7 @@
     "source": "twse_vod"
    },
    "website": null,
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2240,7 +3680,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.advancetek.com.tw/投資人/財務業務/法人說明會",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2302,7 +3742,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.greatchina.com.tw/corporate-information-session/",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2333,7 +3773,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.acme-ferrite.com.tw/Offical_Zone/CorporateGovernance_Seven",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2364,7 +3804,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.fstdisc.com.tw/p2-investors3-1.asp#01",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2396,7 +3836,7 @@
     "offsite": true
    },
    "website": "https://www.inno-stars.com/Financial_Information/",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2458,7 +3898,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.miis.com.tw/investor_1.php?lang=tw&cid=134&id=43",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2489,7 +3929,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.longwell.com.tw/Investment/tou-zi.asp",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2520,7 +3960,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.genesis.com.tw/tw/investor/06.aspx",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2551,7 +3991,7 @@
     "source": "twse_vod"
    },
    "website": null,
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2582,7 +4022,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.janfusun.com.tw/",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2644,7 +4084,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.cvctechnologies.com.tw/news-events/news/131-20261118.html",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2676,7 +4116,7 @@
     "offsite": true
    },
    "website": null,
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2707,7 +4147,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.nafco.com.tw",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2739,7 +4179,7 @@
     "offsite": true
    },
    "website": "https://www.cathayholdings.com/holdings/ir/events_and_announcements/events",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2771,7 +4211,7 @@
     "offsite": true
    },
    "website": "https://www.chateau-hotels.com.tw/investors/calendar.php",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2802,7 +4242,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.franbo.com.tw/invest_info?id=103",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2864,7 +4304,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.foxlink.com/web/",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2895,7 +4335,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.jswire.com.tw",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -2958,7 +4398,7 @@
     "offsite": true
    },
    "website": "https://www.synpower.com.tw/tw/Investors/7/investor-conferences",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3108,16 +4548,15 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/249520261123E001.pdf"
    },
    "video": {
-    "url": "https://irconference.twse.com.tw/2495_11_20261126_ch.mp4",
-    "kind": "mp4",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.infortrend.com/tw/about/investors?tab=Conference",
-   "in_mops": false,
-   "in_twse_vod": true,
+   "in_mops": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/2495-20261126.json",
@@ -3146,7 +4585,7 @@
     "offsite": true
    },
    "website": "https://www.fwd.com.tw/zh-tw/juridical_person.php",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3172,18 +4611,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/233120261126E001.pdf"
    },
    "video": {
-    "url": "https://youtu.be/p9ESQp0GdQg",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.ecs.com.tw/tw/investor/investor-conference",
-   "in_mops": false,
-   "in_twse_vod": true,
+   "in_mops": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -3209,7 +4647,7 @@
     "source": "twse_vod"
    },
    "website": null,
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3241,7 +4679,7 @@
     "offsite": true
    },
    "website": "https://www.alphanetworks.com/index.php/irnews",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3304,7 +4742,7 @@
     "offsite": true
    },
    "website": "https://www.etatung.com/Home/ShowProductionInfo3Idea?ID=9c3a5c5f-6fbf-4418-8c71-3b3fc5c4801f",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3336,7 +4774,7 @@
     "offsite": true
    },
    "website": null,
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3367,7 +4805,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.yourchance.com.tw/",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3398,7 +4836,7 @@
     "source": "twse_vod"
    },
    "website": null,
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3430,7 +4868,7 @@
     "offsite": true
    },
    "website": "https://www.hnfhc.com.tw/HNFHC/ir/p.do",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3462,7 +4900,7 @@
     "offsite": true
    },
    "website": "https://www.feib.com.tw/detail?id=470",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3488,15 +4926,15 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/172220261125E001.pdf"
    },
    "video": {
-    "url": "https://irconference.twse.com.tw/1722_95_20261126_ch.mp4",
-    "kind": "mp4",
-    "source": "twse_vod"
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.taifer.com.tw/",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/1722-20261126.json",
@@ -3524,7 +4962,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.tonyi.com.tw/cusPage.php?id=249",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3556,7 +4994,7 @@
     "offsite": true
    },
    "website": "https://www.dynamic.com.tw/investor.php?id=110",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3619,7 +5057,7 @@
     "offsite": true
    },
    "website": "https://www.ealpha.com.tw/tw/stock_info.asp",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3682,7 +5120,7 @@
     "offsite": true
    },
    "website": "https://www.acergaming.com",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3714,7 +5152,7 @@
     "offsite": true
    },
    "website": "https://www.acer-ast.com/",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3746,7 +5184,7 @@
     "offsite": true
    },
    "website": "https://www.winwayglobal.com/earingCall",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3778,7 +5216,7 @@
     "offsite": true
    },
    "website": "https://www.wontex.com",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3810,7 +5248,7 @@
     "offsite": true
    },
    "website": "https://www.asec.com.tw/investor/54/",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3842,7 +5280,7 @@
     "offsite": true
    },
    "website": "https://www.tccon.com.tw",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3874,7 +5312,7 @@
     "offsite": true
    },
    "website": null,
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3906,7 +5344,7 @@
     "offsite": true
    },
    "website": null,
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -3932,15 +5370,15 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/365320261126E001.pdf"
    },
    "video": {
-    "url": "https://irconference.twse.com.tw/3653_15_20261126_ch.mp4",
-    "kind": "mp4",
-    "source": "twse_vod"
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.jentech.com.tw/zh/institutional-investor-conference-information",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/3653-20261126.json",
@@ -4000,7 +5438,7 @@
     "offsite": true
    },
    "website": "https://www.copartner.com.tw/tw/shareholder/earningscall",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4032,7 +5470,7 @@
     "offsite": true
    },
    "website": "https://www.aot.com.tw/events/",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4089,18 +5527,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/276220261126E001.pdf"
    },
    "video": {
-    "url": "https://youtu.be/hpuY039c_Fg",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://investor.worldgymtaiwan.com/",
-   "in_mops": false,
-   "in_twse_vod": true,
+   "in_mops": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -4121,18 +5558,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/243220261125E001.pdf"
    },
    "video": {
-    "url": "https://www.acergadget.com/investor/#shareholder",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.acergadget.com/investor/",
-   "in_mops": false,
-   "in_twse_vod": true,
+   "in_mops": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -4153,18 +5589,17 @@
     "en": null
    },
    "video": {
-    "url": "https://www.youtube.com/watch?v=Har_tvY2siA",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.tatung.com/tw/info/corporate-report",
-   "in_mops": false,
-   "in_twse_vod": true,
+   "in_mops": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": false,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -4185,18 +5620,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/171420261126E001.pdf"
    },
    "video": {
-    "url": "https://www.youtube.com/watch?v=5cAE7dESxc0",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.htgroup.com.tw/csr-4",
-   "in_mops": false,
-   "in_twse_vod": true,
+   "in_mops": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -4217,18 +5651,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/161220261126E001.pdf"
    },
    "video": {
-    "url": "https://www.youtube.com/watch?v=Xg4XNNJR7fM",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.hong-tai.com.tw/tc/investor17_9_0_0.htm",
-   "in_mops": false,
-   "in_twse_vod": true,
+   "in_mops": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -4254,7 +5687,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.yonyu.com.tw/yonyu/ir05.php",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4286,7 +5719,7 @@
     "offsite": true
    },
    "website": "https://www.tmicl.com.tw/inside-c-11.html",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4317,7 +5750,7 @@
     "source": "twse_vod"
    },
    "website": null,
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4349,7 +5782,7 @@
     "offsite": true
    },
    "website": null,
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4380,7 +5813,7 @@
     "source": "twse_vod"
    },
    "website": null,
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4443,7 +5876,7 @@
     "offsite": true
    },
    "website": "https://www.mitacmdt.com/tw/investors/shareholder-service/investor-conference/",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4500,15 +5933,15 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/776020261125E001.pdf"
    },
    "video": {
-    "url": "https://irconference.twse.com.tw/7760_2_20261126_ch.mp4",
-    "kind": "mp4",
-    "source": "twse_vod"
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.sws.com.tw/investors/legal_list.html",
-   "in_mops": false,
-   "in_twse_vod": true,
+   "in_mops": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/7760-20261126.json",
@@ -4537,7 +5970,7 @@
     "offsite": true
    },
    "website": "https://www.wellysun.com.tw/autopage/3/32",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4563,15 +5996,15 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/657320261126E001.PDF"
    },
    "video": {
-    "url": "https://irconference.twse.com.tw/6573_20_20261126_ch.mp4",
-    "kind": "mp4",
-    "source": "twse_vod"
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.hygroup.com.tw/tw-ww/investors/conference.aspx",
-   "in_mops": false,
-   "in_twse_vod": true,
+   "in_mops": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/6573-20261126.json",
@@ -4600,7 +6033,7 @@
     "offsite": true
    },
    "website": "https://www.jmct.com.tw/",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4694,7 +6127,7 @@
     "offsite": true
    },
    "website": "https://www.gia-tzoong.com.tw/webls-zh-tw/index.html",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4720,15 +6153,15 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/494220261126E001.pdf"
    },
    "video": {
-    "url": "https://irconference.twse.com.tw/4942_13_20261126_ch.mp4",
-    "kind": "mp4",
-    "source": "twse_vod"
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.chiachang.com/tw/investment/Financial-Information.html",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/4942-20261126.json",
@@ -4756,7 +6189,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.everbrite.com.tw/investors/article-detail/earningscall/",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4788,7 +6221,7 @@
     "offsite": true
    },
    "website": "https://www.fructose.com.tw",
-   "in_mops": true,
+   "in_mops": false,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4851,7 +6284,7 @@
     "offsite": true
    },
    "website": null,
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4883,7 +6316,7 @@
     "offsite": true
    },
    "website": "https://www.mitac.com/zh-TW/ir_information/index",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4915,7 +6348,7 @@
     "offsite": true
    },
    "website": "https://www.arcadyan.com/zh-hant/investor/investor-conference/",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -4947,7 +6380,7 @@
     "offsite": true
    },
    "website": "https://www.fstech.com.tw/",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -5041,7 +6474,7 @@
     "offsite": true
    },
    "website": "https://ir.tbb.com.tw/events/investors-conference",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -5098,15 +6531,15 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/231620261126E001.pdf"
    },
    "video": {
-    "url": "https://irconference.twse.com.tw/2316_10_20261126_ch.mp4",
-    "kind": "mp4",
-    "source": "twse_vod"
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.wus.com.tw/index.php/zh-tw/2017-10-17-07-23-12#%E6%B4%BB%E5%8B%95%E8%B3%87%E8%A8%8A",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/2316-20261126.json",
@@ -5129,15 +6562,15 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/206920261123E001.pdf"
    },
    "video": {
-    "url": "https://irconference.twse.com.tw/2069_13_20261126_ch.MP4",
-    "kind": "mp4",
-    "source": "twse_vod"
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.yuenchang.com.tw/zh-TW/roadshow",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/2069-20261126.json",
@@ -5165,7 +6598,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.cmp.com.tw/cht/investor/news#conference",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -5196,7 +6629,7 @@
     "source": "twse_vod"
    },
    "website": "https://www.fopco.com.tw/",
-   "in_mops": false,
+   "in_mops": true,
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
@@ -5222,16 +6655,15 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/121020261126E001.pdf"
    },
    "video": {
-    "url": "https://www.dachan.com/conference",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.dachan.com/conference",
-   "in_mops": false,
-   "in_twse_vod": true,
+   "in_mops": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/1210-20261126.json",
@@ -5254,18 +6686,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/110420261126E001.pdf"
    },
    "video": {
-    "url": "https://youtu.be/P1vV5pdZLH4",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.ucctw.com/m/412-1518-9960.php?Lang=zh-tw",
-   "in_mops": false,
-   "in_twse_vod": true,
+   "in_mops": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -5876,18 +7307,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/695520261124E001.pdf"
    },
    "video": {
-    "url": "https://www.youtube.com/watch?v=YZo0Gg_n2Ow",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.bonraybio.com/tw/investor/presentation",
-   "in_mops": false,
-   "in_twse_vod": true,
+   "in_mops": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -7356,7 +8786,7 @@
    "name": "佳宸",
    "date": "2026-11-24",
    "time": "14:30",
-   "market": "公開發行",
+   "market": "興櫃",
    "industry": null,
    "host": "台新證券",
    "host_source": "mops_summary",
@@ -15361,8 +16791,8 @@
    "place": "線上法說會",
    "mops_summary": "本公司受邀參加群益金鼎證券舉辦2026年線上法說會， 說明公司目前營運成果及未來展望。",
    "slides": {
-    "zh": "https://mopsov.twse.com.tw/nas/STR/618920261117M001.pdf",
-    "en": "https://mopsov.twse.com.tw/nas/STR/618920261117E001.pdf"
+    "zh": "https://mopsov.twse.com.tw/nas/STR/618920261130M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/618920261130E001.pdf"
    },
    "video": {
     "url": null,
@@ -25898,7 +27328,7 @@
    "industry": "半導體業",
    "host": null,
    "host_source": null,
-   "place": "台北市信義路四段236號7樓(宏遠證券股份有限公司)",
+   "place": "台北市中山區明水路700號12樓（凱基證券會議室）",
    "mops_summary": "公司營運近況暨未來展望",
    "slides": {
     "zh": "https://mopsov.twse.com.tw/nas/STR/300620261102M001.pdf",
