@@ -3690,9 +3690,9 @@
    "held": true,
    "has_video": true,
    "has_slides": true,
-   "transcript_status": "pending",
-   "detail": null,
-   "summarized": false
+   "transcript_status": "done",
+   "detail": "detail/6158-20261203.json",
+   "summarized": true
   },
   {
    "id": "3002-20261203",
@@ -3940,9 +3940,9 @@
    "held": true,
    "has_video": true,
    "has_slides": true,
-   "transcript_status": "pending",
-   "detail": null,
-   "summarized": false
+   "transcript_status": "done",
+   "detail": "detail/5516-20261203.json",
+   "summarized": true
   },
   {
    "id": "2498-20261203",
