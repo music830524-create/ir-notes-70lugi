@@ -2,7 +2,7 @@
  "id": "2505-20261204",
  "model": {
   "asr": "faster-whisper-medium",
-  "llm": null
+  "llm": "gemini-3.5-flash-lite"
  },
  "generated_at": "2026-12-04T17:47:39+08:00",
  "audio_duration_s": 316.8,
@@ -16,9 +16,65 @@
  },
  "rtf": 0.294,
  "char_count": 813,
- "highlights": [],
- "financials": [],
- "outlook": [],
+ "highlights": [
+  {
+   "text": "115年1到9月營收57億元，毛利15億元，營業淨利10.68億元，本期淨利9.88億元，每股盈餘為2.59元。",
+   "ts": "00:01:56"
+  }
+ ],
+ "financials": [
+  {
+   "label": "115年1-9月 營收",
+   "value": "57 億元",
+   "src": "逐字稿 00:01:56"
+  },
+  {
+   "label": "115年1-9月 毛利",
+   "value": "15 億元",
+   "src": "逐字稿 00:02:00"
+  },
+  {
+   "label": "115年1-9月 營業淨利",
+   "value": "10.68 億元",
+   "src": "逐字稿 00:02:02"
+  },
+  {
+   "label": "115年1-9月 本期淨利",
+   "value": "9.88 億元",
+   "src": "逐字稿 00:02:12"
+  },
+  {
+   "label": "115年1-9月 每股盈餘",
+   "value": "2.59 元",
+   "src": "逐字稿 00:02:16"
+  }
+ ],
+ "outlook": [
+  {
+   "text": "國揚翡翠森林預計在116年取得使照。",
+   "ts": "00:03:17"
+  },
+  {
+   "text": "國揚光合預計在118年取得使照。",
+   "ts": "00:03:22"
+  },
+  {
+   "text": "國揚國育預計在119年取得使照。",
+   "ts": "00:03:27"
+  },
+  {
+   "text": "峻陽原創預計是在116年取得使照。",
+   "ts": "00:03:34"
+  },
+  {
+   "text": "國揚前瞻預計在119年取得使照。",
+   "ts": "00:03:39"
+  },
+  {
+   "text": "國揚創新預計在119年取得使照。",
+   "ts": "00:03:43"
+  }
+ ],
  "qa": [],
  "transcript": [
   {
@@ -536,5 +592,24 @@
   "homophone": true,
   "fixstats": {},
   "dropped_segments": 1
- }
+ },
+ "sections_meta": {
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-04T21:38:02+08:00",
+  "calls": 1,
+  "retries": 0,
+  "seconds": 3.8,
+  "in_tokens": 1939,
+  "out_tokens": 653,
+  "financials_in": 5,
+  "financials_kept": 5,
+  "financials_dropped": [],
+  "highlights_dropped": [],
+  "text_numbers_unverified": 0,
+  "shortfall": [
+   "重點1",
+   "問答0"
+  ]
+ },
+ "sections_note": "重點／財務／展望／問答由 AI（gemini-3.5-flash-lite）依簡報與逐字稿整理；財務與重點數字已比對原文（含億／百萬／萬／千元換算），對不上的已剔除。逐字稿為語音辨識，專有名詞可能有誤。 這次列出的項目偏少，未再重送。"
 }
