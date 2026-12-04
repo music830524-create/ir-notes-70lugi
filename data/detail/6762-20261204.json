@@ -2,7 +2,7 @@
  "id": "6762-20261204",
  "model": {
   "asr": "faster-whisper-medium",
-  "llm": null
+  "llm": "gemini-3.5-flash-lite"
  },
  "generated_at": "2026-12-05T03:45:28+08:00",
  "audio_duration_s": 1537.7,
@@ -16,9 +16,54 @@
  },
  "rtf": 0.462,
  "char_count": 4725,
- "highlights": [],
- "financials": [],
- "outlook": [],
+ "highlights": [
+  {
+   "text": "今年跟去年來比的話，營收有小幅度的一個增長，Q1-Q3營收去年度同期是513，今年是517。",
+   "ts": "00:00:48"
+  },
+  {
+   "text": "在 EPS 部分，去年的同期是0.6，現在 Q1-Q3 是 1.45。",
+   "ts": "00:01:02"
+  }
+ ],
+ "financials": [
+  {
+   "label": "Q1-Q3 營收",
+   "value": "去年同期 513、今年 517",
+   "src": "逐字稿 00:00:53"
+  },
+  {
+   "label": "Q1-Q3 EPS",
+   "value": "去年同期 0.6、今年 1.45",
+   "src": "逐字稿 00:01:02"
+  }
+ ],
+ "outlook": [
+  {
+   "text": "亞培二尖瓣手術器械量產中的 G5，2027年目前收到的一個數字大約是 80K 套的一個數量；今年下半年也開始跟他們進行 G6 的開發當中的開發當中。",
+   "ts": "00:09:53"
+  },
+  {
+   "text": "Porsche 監造系統目前的預期明年度會成長，預期會有 65k 套的一個 forecast。",
+   "ts": "00:11:15"
+  },
+  {
+   "text": "Cardation 預期在 2027年會有穩定的成長，大概會在 50-70kT 的 forecast。",
+   "ts": "00:12:29"
+  },
+  {
+   "text": "安全注射器預計 2027年其中一個模組 500kT 會跟輝瑞藥廠做藥物搭配來做整合生產跟出口；另外一個模組也許在明年會有 100萬套的需求。",
+   "ts": "00:13:42"
+  },
+  {
+   "text": "Boston Scientific 預估在 2027年會有 35K 套的 forecast，2028年也會繼續成長到 45K 套的一個需求。",
+   "ts": "00:15:26"
+  },
+  {
+   "text": "Size Science 預期明年會有 50k 套。",
+   "ts": "00:18:13"
+  }
+ ],
  "qa": [],
  "transcript": [
   {
@@ -2560,5 +2605,25 @@
   "homophone": true,
   "fixstats": {},
   "dropped_segments": 0
- }
+ },
+ "sections_meta": {
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-05T05:38:57+08:00",
+  "calls": 1,
+  "retries": 0,
+  "seconds": 12.0,
+  "in_tokens": 7137,
+  "out_tokens": 640,
+  "financials_in": 2,
+  "financials_kept": 2,
+  "financials_dropped": [],
+  "highlights_dropped": [],
+  "text_numbers_unverified": 0,
+  "shortfall": [
+   "重點2",
+   "財務2",
+   "問答0"
+  ]
+ },
+ "sections_note": "重點／財務／展望／問答由 AI（gemini-3.5-flash-lite）依簡報與逐字稿整理；財務與重點數字已比對原文（含億／百萬／萬／千元換算），對不上的已剔除。逐字稿為語音辨識，專有名詞可能有誤。 這次列出的項目偏少，未再重送。"
 }
