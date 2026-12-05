@@ -2,7 +2,7 @@
  "id": "8107-20261203",
  "model": {
   "asr": "faster-whisper-medium",
-  "llm": null
+  "llm": "gemini-3.5-flash-lite"
  },
  "generated_at": "2026-12-05T10:36:33+08:00",
  "audio_duration_s": 450.3,
@@ -16,9 +16,47 @@
  },
  "rtf": 0.795,
  "char_count": 1545,
- "highlights": [],
- "financials": [],
- "outlook": [],
+ "highlights": [
+  {
+   "text": "大億金茂創立至今已28年，股票代號為8107，實收資本額為新台幣7.5億元，深耕車用領域十餘年。",
+   "ts": "00:01:02"
+  },
+  {
+   "text": "2026年前三季合併營收為新台幣5.17億元，主因泰國銀行端購車貸款持續緊縮、車市需求放緩及泰國當地水患造成皮卡零組件拉貨節奏放緩。",
+   "ts": "00:03:56"
+  },
+  {
+   "text": "因營收規模縮減、產能稼動率下滑，2026年前三季本業呈現虧損狀態，但受惠金融資產認列未實現公允價值評價利益，帶動整體稅後淨利維持正數，每股盈餘為1.42元。",
+   "ts": "00:04:56"
+  }
+ ],
+ "financials": [
+  {
+   "label": "實收資本額",
+   "value": "7.5億元",
+   "src": "逐字稿 00:01:12"
+  },
+  {
+   "label": "2026年前三季合併營收",
+   "value": "5.17億元",
+   "src": "逐字稿 00:03:56"
+  },
+  {
+   "label": "2026年前三季每股盈餘",
+   "value": "1.42元",
+   "src": "逐字稿 00:05:33"
+  }
+ ],
+ "outlook": [
+  {
+   "text": "公司在維持既有核心業務的同時，持續投入其他車用零組件的研發與客戶開發，目前新業務尚在起步階段。",
+   "ts": "00:03:04"
+  },
+  {
+   "text": "現階段團隊仍將全力聚焦於本業的嚴格成本控管、加速庫存去化以及新車用產品業務的開發，致力於本業營運能重回獲利。",
+   "ts": "00:04:46"
+  }
+ ],
  "qa": [],
  "transcript": [
   {
@@ -728,5 +766,24 @@
   "homophone": true,
   "fixstats": {},
   "dropped_segments": 1
- }
+ },
+ "sections_meta": {
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-05T11:33:37+08:00",
+  "calls": 1,
+  "retries": 0,
+  "seconds": 12.8,
+  "in_tokens": 2688,
+  "out_tokens": 575,
+  "financials_in": 3,
+  "financials_kept": 3,
+  "financials_dropped": [],
+  "highlights_dropped": [],
+  "text_numbers_unverified": 0,
+  "shortfall": [
+   "財務3",
+   "問答0"
+  ]
+ },
+ "sections_note": "重點／財務／展望／問答由 AI（gemini-3.5-flash-lite）依簡報與逐字稿整理；財務與重點數字已比對原文（含億／百萬／萬／千元換算），對不上的已剔除。逐字稿為語音辨識，專有名詞可能有誤。 這次列出的項目偏少，未再重送。"
 }
