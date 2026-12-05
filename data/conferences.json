@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:28:08+00:00",
+ "generated_at": "2026-12-05T13:23:36+00:00",
  "sources": [
   "TWSE WebPro 影音 categoryId 148/101 的 mp4，170 為站外連結",
   "MOPS 法人說明會公告 (t100sb02_1，行事曆與簡報，不含影片)"
@@ -2011,6 +2011,37 @@
     "source": null
    },
    "website": "https://www.tunghosteel.com/Home/Index",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "1339-20261208",
+   "code": "1339",
+   "name": "昭輝",
+   "date": "2026-12-08",
+   "time": "15:00",
+   "market": "上市",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "彰化縣鹿港鎮興業路8號(昭輝辦公大樓會議室)",
+   "mops_summary": "介紹公司概況，說明營運成果和未來展望",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.yccco.com.tw/law-meeting?lang=TW",
    "in_mops": true,
    "in_twse_vod": false,
    "held": false,
