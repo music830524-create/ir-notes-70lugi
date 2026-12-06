@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T03:16:09+00:00",
+ "generated_at": "2026-12-06T13:33:11+00:00",
  "sources": [
   "TWSE WebPro 影音 categoryId 148/101 的 mp4，170 為站外連結",
   "MOPS 法人說明會公告 (t100sb02_1，行事曆與簡報，不含影片)"
@@ -2963,8 +2963,8 @@
    "place": "Webex線上會議",
    "mops_summary": "受邀參加福邦證券舉辦線上法人說明會，就本公司已公開之財務業務資訊作說明。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/775720261206M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/775720261206E001.pdf"
    },
    "video": {
     "url": null,
@@ -2976,7 +2976,7 @@
    "in_twse_vod": false,
    "held": false,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -3008,6 +3008,37 @@
    "held": false,
    "has_video": false,
    "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "4716-20261207",
+   "code": "4716",
+   "name": "大立",
+   "date": "2026-12-07",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "高雄市永安區永工二路18號",
+   "mops_summary": "說明本公司營運概況、財務及業務相關資訊。",
+   "slides": {
+    "zh": "https://mopsov.twse.com.tw/nas/STR/471620261206M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/471620261206E001.pdf"
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.daily-polymer.com/zh-tw/",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
