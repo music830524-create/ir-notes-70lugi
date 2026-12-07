@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T21:54:03+00:00",
+ "generated_at": "2026-12-07T03:32:26+00:00",
  "sources": [
   "TWSE WebPro 影音 categoryId 148/101 的 mp4，170 為站外連結",
   "MOPS 法人說明會公告 (t100sb02_1，行事曆與簡報，不含影片)"
@@ -616,6 +616,37 @@
     "source": null
    },
    "website": "https://www.cbtech.com.tw/web/investor/conference.jsp?lang=tw",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "1234-20261215",
+   "code": "1234",
+   "name": "黑松",
+   "date": "2026-12-15",
+   "time": "14:30",
+   "market": "上市",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "臺灣證券交易所1樓資訊展示中心(臺北市信義區信義路五段7號1樓)",
+   "mops_summary": "公司簡介及營運報告",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.heysong.com.tw/investor/stockconference/",
    "in_mops": true,
    "in_twse_vod": false,
    "held": false,
@@ -2591,8 +2622,8 @@
    "place": "臺灣證券交易所1樓資訊展示中心(台北市信義區信義路五段7號1樓)",
    "mops_summary": "公司財務營運概況及未來展望",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/251620261207M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/251620261207E001.pdf"
    },
    "video": {
     "url": null,
@@ -2604,7 +2635,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
