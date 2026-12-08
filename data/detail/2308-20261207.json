@@ -2,7 +2,7 @@
  "id": "2308-20261207",
  "model": {
   "asr": "faster-whisper-medium",
-  "llm": null
+  "llm": "gemini-3.5-flash-lite"
  },
  "generated_at": "2026-12-08T00:12:28+08:00",
  "audio_duration_s": 1778.5,
@@ -16,9 +16,29 @@
  },
  "rtf": 1.474,
  "char_count": 4935,
- "highlights": [],
- "financials": [],
- "outlook": [],
+ "highlights": [
+  {
+   "text": "第三季營收比去年同期成長31%，但遇到零組件供應鏈的長短料問題，以及客人資料中心建置延誤，導致部分訂單無法轉換成實際營收。",
+   "ts": "00:01:44"
+  },
+  {
+   "text": "第四季營收預期會比較好，十月營收比前面的月份都好上一些。",
+   "ts": "00:04:47"
+  }
+ ],
+ "financials": [
+  {
+   "label": "第三季毛利金額",
+   "value": "672億元",
+   "src": "逐字稿 00:05:06"
+  }
+ ],
+ "outlook": [
+  {
+   "text": "管理層預期第四季營收會比較好，十月營收已比前面月份好上一些。",
+   "ts": "00:04:47"
+  }
+ ],
  "qa": [],
  "transcript": [
   {
@@ -2600,5 +2620,25 @@
   "homophone": true,
   "fixstats": {},
   "dropped_segments": 8
- }
+ },
+ "sections_meta": {
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-08T08:00:43+08:00",
+  "calls": 1,
+  "retries": 0,
+  "seconds": 2.2,
+  "in_tokens": 7254,
+  "out_tokens": 257,
+  "financials_in": 1,
+  "financials_kept": 1,
+  "financials_dropped": [],
+  "highlights_dropped": [],
+  "text_numbers_unverified": 0,
+  "shortfall": [
+   "重點2",
+   "財務1",
+   "問答0"
+  ]
+ },
+ "sections_note": "重點／財務／展望／問答由 AI（gemini-3.5-flash-lite）依簡報與逐字稿整理；財務與重點數字已比對原文（含億／百萬／萬／千元換算），對不上的已剔除。逐字稿為語音辨識，專有名詞可能有誤。 這次列出的項目偏少，未再重送。"
 }
