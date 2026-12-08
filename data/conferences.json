@@ -4064,7 +4064,7 @@
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/2308-20261207.json",
-   "summarized": false
+   "summarized": true
   },
   {
    "id": "8930-20261207",
@@ -4095,7 +4095,7 @@
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/8930-20261207.json",
-   "summarized": false
+   "summarized": true
   },
   {
    "id": "8927-20261207",
