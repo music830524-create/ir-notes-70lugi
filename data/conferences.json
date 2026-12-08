@@ -3878,7 +3878,7 @@
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/6996-20261208.json",
-   "summarized": false
+   "summarized": true
   },
   {
    "id": "3709-20261208",
@@ -3909,7 +3909,7 @@
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/3709-20261208.json",
-   "summarized": false
+   "summarized": true
   },
   {
    "id": "2006-20261208",
@@ -3940,7 +3940,7 @@
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/2006-20261208.json",
-   "summarized": false
+   "summarized": true
   },
   {
    "id": "1339-20261208",
@@ -4033,7 +4033,7 @@
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/8464-20261208.json",
-   "summarized": false
+   "summarized": true
   },
   {
    "id": "8421-20261208",
