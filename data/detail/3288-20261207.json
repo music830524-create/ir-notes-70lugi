@@ -2,7 +2,7 @@
  "id": "3288-20261207",
  "model": {
   "asr": "faster-whisper-medium",
-  "llm": null
+  "llm": "gemini-3.5-flash-lite"
  },
  "generated_at": "2026-12-08T13:27:35+08:00",
  "audio_duration_s": 1111.8,
@@ -16,9 +16,23 @@
  },
  "rtf": 1.056,
  "char_count": 3309,
- "highlights": [],
+ "highlights": [
+  {
+   "text": "點晶核心價值為創意、時尚、可靠性、一致性與雲端性，早期從筆記型電腦風扇驅動晶片起家，並拓展至LED看板驅動晶片及VCM自動對焦方案。",
+   "ts": "00:03:02"
+  },
+  {
+   "text": "公司曾因產品線被市場跟進導致毛利下降，每顆毛利僅剩0.1人民幣，後調整策略並經歷庫存打除與轉型期，目前積極佈局電動車、AI、元宇宙與ESG等新興應用。",
+   "ts": "00:12:16"
+  }
+ ],
  "financials": [],
- "outlook": [],
+ "outlook": [
+  {
+   "text": "隨著新技術推出並推廣佈局到2030年，預期LED與Power兩塊業務能達到平衡的狀態。",
+   "ts": "00:16:46"
+  }
+ ],
  "qa": [],
  "transcript": [
   {
@@ -1594,5 +1608,25 @@
    "細光子": 1
   },
   "dropped_segments": 0
- }
+ },
+ "sections_meta": {
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-08T18:50:44+08:00",
+  "calls": 2,
+  "retries": 1,
+  "seconds": 130.9,
+  "in_tokens": 4888,
+  "out_tokens": 254,
+  "financials_in": 0,
+  "financials_kept": 0,
+  "financials_dropped": [],
+  "highlights_dropped": [],
+  "text_numbers_unverified": 0,
+  "shortfall": [
+   "重點2",
+   "財務0",
+   "問答0"
+  ]
+ },
+ "sections_note": "重點／財務／展望／問答由 AI（gemini-3.5-flash-lite）依簡報與逐字稿整理；財務與重點數字已比對原文（含億／百萬／萬／千元換算），對不上的已剔除。逐字稿為語音辨識，專有名詞可能有誤。 這次列出的項目偏少，未再重送。"
 }
