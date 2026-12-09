@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T18:32:22+00:00",
+ "generated_at": "2026-12-09T04:49:48+00:00",
  "sources": [
   "TWSE WebPro 影音 categoryId 148/101 的 mp4，170 為站外連結",
   "MOPS 法人說明會公告 (t100sb02_1，行事曆與簡報，不含影片)"
@@ -719,6 +719,37 @@
    "summarized": false
   },
   {
+   "id": "6875-20261216",
+   "code": "6875",
+   "name": "國邑*",
+   "date": "2026-12-16",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "元大證券",
+   "host_source": "mops_summary",
+   "place": "台北市南港區忠孝東路七段508號1樓(台北生技園區)",
+   "mops_summary": "本公司受邀參加元大證券舉辦之法人說明會，說明本公司之營運成果及未來展望。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.pharmosa.com.tw/investor_events",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
    "id": "5450-20261216",
    "code": "5450",
    "name": "南良",
@@ -1122,6 +1153,37 @@
    "summarized": false
   },
   {
+   "id": "2425-20261214",
+   "code": "2425",
+   "name": "承啟",
+   "date": "2026-12-14",
+   "time": "14:00",
+   "market": "上市",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "福邦證券(台北市中正區忠孝西路一段6號14樓)",
+   "mops_summary": "公司營運成果及未來展望",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.chaintech.com.tw/Investors.aspx?cid=3351&type=1",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
    "id": "2065-20261214",
    "code": "2065",
    "name": "世豐",
@@ -1143,6 +1205,37 @@
     "source": null
    },
    "website": "https://www.shehfung.com/index.php?option=module&lang=cht&task=pageinfo&id=347&index=4",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "1591-20261214",
+   "code": "1591",
+   "name": "駿吉-KY",
+   "date": "2026-12-14",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "國票證券",
+   "host_source": "mops_summary",
+   "place": "台北市南京東路五段188號15樓（國票證券法人部）",
+   "mops_summary": "本公司受邀參加國票證券舉辦之法人說明會，說明公司營運概況及未來展望。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.inmaxholding.com/invest4.html",
    "in_mops": true,
    "in_twse_vod": false,
    "held": false,
@@ -2290,6 +2383,37 @@
     "source": null
    },
    "website": "https://www.scientech.com.tw/zh-hant/Investor/Shareholder/InvestorConference",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": true,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "3357-20261210",
+   "code": "3357",
+   "name": "臺慶科",
+   "date": "2026-12-10",
+   "time": "13:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "台北茹曦酒店 (台北市松山區敦化北路100號)",
+   "mops_summary": "本公司將於2026/12/10參加群益證券投資論壇，就本公司已公布之經營績效等相關資訊做說明。",
+   "slides": {
+    "zh": "https://mopsov.twse.com.tw/nas/STR/335720261209M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/335720261209E001.pdf"
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.tai-tech.com.tw/data-113855",
    "in_mops": true,
    "in_twse_vod": false,
    "held": false,
@@ -4299,8 +4423,8 @@
    "place": "台北市信義區松仁路89號2樓",
    "mops_summary": "華南永昌證券舉辦之法人說明會，向投資人說明財務成果及本年度營運概況暨業務相關資訊",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/371720261208M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/371720261208E001.pdf"
    },
    "video": {
     "url": "https://irconference.twse.com.tw/3717_7_20261208_ch.mp4",
@@ -4312,7 +4436,7 @@
    "in_twse_vod": true,
    "held": true,
    "has_video": true,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "pending",
    "detail": null,
    "summarized": false
