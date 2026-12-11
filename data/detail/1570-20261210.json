@@ -2,7 +2,7 @@
  "id": "1570-20261210",
  "model": {
   "asr": "faster-whisper-medium",
-  "llm": null
+  "llm": "gemini-3.5-flash-lite"
  },
  "generated_at": "2026-12-10T18:30:46+08:00",
  "audio_duration_s": 536.5,
@@ -16,9 +16,64 @@
  },
  "rtf": 0.232,
  "char_count": 1389,
- "highlights": [],
- "financials": [],
- "outlook": [],
+ "highlights": [
+  {
+   "text": "力肯資本額為新台幣5.15億元，員工人數大約為95人，核心業務為開發、生產與銷售專業級工具，橫跨氣動與電動平台。",
+   "ts": "00:02:56"
+  },
+  {
+   "text": "2026年成立車用電子部門，佈局電動載具馬達系統，應用範圍從電動滑板車、電動自行車延伸至兩輪與三輪電動機車。",
+   "ts": "00:04:22"
+  }
+ ],
+ "financials": [
+  {
+   "label": "2025年營收",
+   "value": "4.93億元",
+   "src": "逐字稿 00:05:03"
+  },
+  {
+   "label": "2026年前三季營業額",
+   "value": "3.825億元",
+   "src": "逐字稿 00:05:13"
+  },
+  {
+   "label": "2026年至11月營收",
+   "value": "4.7億元",
+   "src": "逐字稿 00:05:20"
+  },
+  {
+   "label": "2026年前三季營收",
+   "value": "3.85億元",
+   "src": "逐字稿 00:06:03"
+  },
+  {
+   "label": "2026年前三季獲利",
+   "value": "0.3億元",
+   "src": "逐字稿 00:06:08"
+  },
+  {
+   "label": "2026年前三季EPS",
+   "value": "0.6億元",
+   "src": "逐字稿 00:06:08"
+  },
+  {
+   "label": "2022年每股淨值",
+   "value": "17.71元",
+   "src": "逐字稿 00:06:58"
+  },
+  {
+   "label": "2026年Q3每股淨值",
+   "value": "20.29元",
+   "src": "逐字稿 00:07:01"
+  }
+ ],
+ "outlook": [
+  {
+   "text": "持續顧好本業工具與馬達產品的推進。",
+   "ts": "00:07:28"
+  }
+ ],
  "qa": [],
  "transcript": [
   {
@@ -752,5 +807,24 @@
   "homophone": true,
   "fixstats": {},
   "dropped_segments": 0
- }
+ },
+ "sections_meta": {
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-11T12:21:35+08:00",
+  "calls": 1,
+  "retries": 0,
+  "seconds": 5.3,
+  "in_tokens": 2653,
+  "out_tokens": 648,
+  "financials_in": 8,
+  "financials_kept": 8,
+  "financials_dropped": [],
+  "highlights_dropped": [],
+  "text_numbers_unverified": 0,
+  "shortfall": [
+   "重點2",
+   "問答0"
+  ]
+ },
+ "sections_note": "重點／財務／展望／問答由 AI（gemini-3.5-flash-lite）依簡報與逐字稿整理；財務與重點數字已比對原文（含億／百萬／萬／千元換算），對不上的已剔除。逐字稿為語音辨識，專有名詞可能有誤。 這次列出的項目偏少，未再重送。"
 }
