@@ -8066,9 +8066,9 @@
    "held": true,
    "has_video": true,
    "has_slides": true,
-   "transcript_status": "pending",
-   "detail": null,
-   "summarized": false
+   "transcript_status": "done",
+   "detail": "detail/8016-20261208.json",
+   "summarized": true
   },
   {
    "id": "6640-20261208",
