@@ -7140,9 +7140,9 @@
    "held": true,
    "has_video": true,
    "has_slides": true,
-   "transcript_status": "pending",
-   "detail": null,
-   "summarized": false
+   "transcript_status": "done",
+   "detail": "detail/5609-20261209.json",
+   "summarized": true
   },
   {
    "id": "4433-20261209",
