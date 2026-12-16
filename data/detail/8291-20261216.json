@@ -2,7 +2,7 @@
  "id": "8291-20261216",
  "model": {
   "asr": "faster-whisper-medium",
-  "llm": null
+  "llm": "gemini-3.5-flash-lite"
  },
  "generated_at": "2026-12-17T01:26:39+08:00",
  "audio_duration_s": 699.4,
@@ -16,9 +16,59 @@
  },
  "rtf": 0.748,
  "char_count": 2765,
- "highlights": [],
- "financials": [],
- "outlook": [],
+ "highlights": [
+  {
+   "text": "公司目前正處於轉型期，因生產成本增加及虧損累積，已於2024年8月經董事會通過暫時停止生產，並持續透過庫存品與供應鏈關係維持小規模營收。",
+   "ts": "00:03:34"
+  },
+  {
+   "text": "2026年第三季單季營業費用較去年同期減少5%，EPS從-0.94%增加到-0.15%，主要來自營收與費用管控的效果。",
+   "ts": "00:08:17"
+  }
+ ],
+ "financials": [
+  {
+   "label": "2026年第三季單季營業費用年減",
+   "value": "年減 5%",
+   "src": "逐字稿 00:08:17"
+  },
+  {
+   "label": "2026年第三季EPS",
+   "value": "-0.15%",
+   "src": "逐字稿 00:08:28"
+  },
+  {
+   "label": "2026年前三季累計營收",
+   "value": "315萬",
+   "src": "逐字稿 00:09:18"
+  },
+  {
+   "label": "2025年前三季累計營收",
+   "value": "180萬",
+   "src": "逐字稿 00:09:20"
+  },
+  {
+   "label": "資產總計",
+   "value": "3.41億",
+   "src": "逐字稿 00:09:43"
+  },
+  {
+   "label": "負債總計",
+   "value": "2.92億",
+   "src": "逐字稿 00:09:43"
+  },
+  {
+   "label": "權益",
+   "value": "約 4900萬",
+   "src": "逐字稿 00:09:43"
+  }
+ ],
+ "outlook": [
+  {
+   "text": "公司未來重點將放在新材料開發、多元化銷售模式、維持上櫃資格與財務穩定，以及持續降低成本並增加現金流。",
+   "ts": "00:10:25"
+  }
+ ],
  "qa": [],
  "transcript": [
   {
@@ -1280,5 +1330,24 @@
   "homophone": true,
   "fixstats": {},
   "dropped_segments": 0
- }
+ },
+ "sections_meta": {
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-17T05:40:59+08:00",
+  "calls": 1,
+  "retries": 0,
+  "seconds": 7.0,
+  "in_tokens": 4293,
+  "out_tokens": 602,
+  "financials_in": 7,
+  "financials_kept": 7,
+  "financials_dropped": [],
+  "highlights_dropped": [],
+  "text_numbers_unverified": 0,
+  "shortfall": [
+   "重點2",
+   "問答0"
+  ]
+ },
+ "sections_note": "重點／財務／展望／問答由 AI（gemini-3.5-flash-lite）依簡報與逐字稿整理；財務與重點數字已比對原文（含億／百萬／萬／千元換算），對不上的已剔除。逐字稿為語音辨識，專有名詞可能有誤。 這次列出的項目偏少，未再重送。"
 }
