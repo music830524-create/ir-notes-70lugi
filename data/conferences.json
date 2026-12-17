@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T19:01:55+00:00",
+ "generated_at": "2026-12-17T23:39:35+00:00",
  "sources": [
   "TWSE WebPro 影音 categoryId 148/101 的 mp4，170 為站外連結",
   "MOPS 法人說明會公告 (t100sb02_1，行事曆與簡報，不含影片)"
@@ -24406,7 +24406,7 @@
    "name": "英柏得",
    "date": "2026-11-27",
    "time": "14:30",
-   "market": "興櫃",
+   "market": "上市",
    "industry": null,
    "host": null,
    "host_source": null,
@@ -32032,7 +32032,7 @@
    "name": "登豐",
    "date": "2026-11-23",
    "time": "14:30",
-   "market": "興櫃",
+   "market": "上櫃",
    "industry": null,
    "host": null,
    "host_source": null,
@@ -33029,10 +33029,10 @@
    "host": "華南永昌證券",
    "host_source": "mops_summary",
    "place": "晶華國際酒店 (台北市中山北路二段39巷3號4樓)",
-   "mops_summary": "本公司受邀參加華南永昌綜合證券舉辦之之法人說明會「產業趨勢暨企業論壇」，說明本公司115年第三季營運成果及未來展望。",
+   "mops_summary": "本公司受邀參加華南永昌綜合證券舉辦之法人說明會「產業趨勢暨企業論壇」，說明本公司115年第三季營運成果及未來展望。",
    "slides": {
-    "zh": "https://mopsov.twse.com.tw/nas/STR/780520261119M001.pdf",
-    "en": "https://mopsov.twse.com.tw/nas/STR/780520261119E001.pdf"
+    "zh": "https://mopsov.twse.com.tw/nas/STR/780520261119M002.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/780520261119E002.pdf"
    },
    "video": {
     "url": null,
@@ -36348,8 +36348,8 @@
    "place": "台北君悅酒店3F凱悅廳一區(台北市信義區松壽路2號)",
    "mops_summary": "本次業績發表會將由本公司經營團隊說明產業發展、財務業務狀況、未來風險、公司治理及企業社會責任及財團法人中華民國證券櫃檯買賣中心有價證券董事會暨上櫃審議委員會要求補充揭露事項。",
    "slides": {
-    "zh": "https://mopsov.twse.com.tw/nas/STR/766920261118M001.pdf",
-    "en": "https://mopsov.twse.com.tw/nas/STR/766920261118E001.pdf"
+    "zh": "https://mopsov.twse.com.tw/nas/STR/766920261118M003.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/766920261118E003.pdf"
    },
    "video": {
     "url": null,
@@ -37829,7 +37829,7 @@
    "name": "大大寬頻",
    "date": "2026-11-17",
    "time": "14:30",
-   "market": "興櫃",
+   "market": "上市",
    "industry": null,
    "host": null,
    "host_source": null,
@@ -39131,7 +39131,7 @@
    "name": "貝爾威勒",
    "date": "2026-11-16",
    "time": "15:00",
-   "market": "興櫃",
+   "market": "上市",
    "industry": null,
    "host": null,
    "host_source": null,
