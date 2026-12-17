@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T17:16:34+00:00",
+ "generated_at": "2026-12-17T00:07:48+00:00",
  "sources": [
   "TWSE WebPro 影音 categoryId 148/101 的 mp4，170 為站外連結",
   "MOPS 法人說明會公告 (t100sb02_1，行事曆與簡報，不含影片)"
@@ -2362,6 +2362,37 @@
    "summarized": false
   },
   {
+   "id": "2718-20261218",
+   "code": "2718",
+   "name": "全心投控",
+   "date": "2026-12-18",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "本公司受邀參加元大證券舉辦之線上法說會",
+   "mops_summary": "說明115年第三季公司營運狀況",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.allmindholdings.com.tw/",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
    "id": "2612-20261218",
    "code": "2612",
    "name": "中航",
@@ -3856,7 +3887,7 @@
    "date": "2026-12-17",
    "time": "14:00",
    "market": "上市",
-   "industry": null,
+   "industry": "建材營造",
    "host": null,
    "host_source": null,
    "place": "線上法人說明會",
@@ -3866,17 +3897,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/253820261216E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.zucast.com/webcast/boPUdImF",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.keetai.com.tw/5",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -4197,7 +4229,7 @@
    "date": "2026-12-16",
    "time": "15:30",
    "market": "上櫃",
-   "industry": null,
+   "industry": "電子零組件業",
    "host": null,
    "host_source": null,
    "place": "櫃買中心11樓多功能資訊媒體區 (地址:台北市中正區羅斯福路二段100號)",
@@ -4207,17 +4239,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/622020261216E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://vimeo.com/1255746513",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.cables.com.tw/seminar-2.html",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -4321,7 +4354,7 @@
    "date": "2026-12-16",
    "time": "15:00",
    "market": "上櫃",
-   "industry": null,
+   "industry": "生技醫療業",
    "host": "元大證券",
    "host_source": "mops_summary",
    "place": "線上法人說明會",
@@ -4331,17 +4364,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/415720261216E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://youtu.be/RfdG41aP85s",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.taigenbiotech.com/tw/shareholder/conference",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -4414,7 +4448,7 @@
    "date": "2026-12-16",
    "time": "14:50",
    "market": "上櫃",
-   "industry": null,
+   "industry": "生技醫療業",
    "host": "兆豐證券",
    "host_source": "mops_summary",
    "place": "台北市中正區忠孝東路二段95號13樓(兆豐證券總公司)",
@@ -4424,17 +4458,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/649220261216E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://youtu.be/3HeJoEJ9YwU",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": null,
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -4476,7 +4511,7 @@
    "date": "2026-12-16",
    "time": "14:30",
    "market": "上市",
-   "industry": null,
+   "industry": "其他",
    "host": null,
    "host_source": null,
    "place": "台北市中正區新生南路一段50號3樓",
@@ -4486,17 +4521,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/841120261216E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://drive.google.com/file/d/1XPDg53v_dR9SWF3JVjIFFrIFH6zXxUji/view",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": null,
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -4600,7 +4636,7 @@
    "date": "2026-12-16",
    "time": "14:30",
    "market": "上市",
-   "industry": null,
+   "industry": "綠能環保",
    "host": "富邦證券",
    "host_source": "mops_summary",
    "place": "線上法人說明會。",
@@ -4610,17 +4646,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/696920261216E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://youtu.be/VrKm9t5AoFU",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.transcene.com.tw/",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -4662,7 +4699,7 @@
    "date": "2026-12-16",
    "time": "14:30",
    "market": "上櫃",
-   "industry": null,
+   "industry": "生技醫療業",
    "host": "元大證券",
    "host_source": "mops_summary",
    "place": "台北市南港區忠孝東路七段508號1樓(台北生技園區)",
@@ -4672,17 +4709,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/687520261216E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://youtu.be/kuScvnuQppE",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.pharmosa.com.tw/investor_events",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -4879,7 +4917,7 @@
    "date": "2026-12-16",
    "time": "14:30",
    "market": "上櫃",
-   "industry": null,
+   "industry": "化學工業",
    "host": null,
    "host_source": null,
    "place": "線上法人說明會",
@@ -4889,17 +4927,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/474120261215E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://youtu.be/0MTsOeS6CJ0",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.jetbest.com/tw/investor.html",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -4941,7 +4980,7 @@
    "date": "2026-12-16",
    "time": "14:30",
    "market": "上櫃",
-   "industry": null,
+   "industry": "電子零組件業",
    "host": "台新證券",
    "host_source": "mops_summary",
    "place": "線上法說會",
@@ -4951,17 +4990,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/368920261216E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://youtu.be/aBWLxionbc8",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.ude-corp.com/tw/news/category/1",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -5034,7 +5074,7 @@
    "date": "2026-12-16",
    "time": "14:30",
    "market": "上櫃",
-   "industry": null,
+   "industry": "生技醫療業",
    "host": "群益金鼎證券",
    "host_source": "mops_summary",
    "place": "線上法說會",
@@ -5044,17 +5084,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/181320261216E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://youtu.be/Vwr7RYAH0Xg",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.gialens.com.tw/",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -5313,7 +5354,7 @@
    "date": "2026-12-16",
    "time": "14:00",
    "market": "上市",
-   "industry": null,
+   "industry": "其他",
    "host": "元大證券",
    "host_source": "mops_summary",
    "place": "線上法說會",
@@ -5323,17 +5364,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/650420261216E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://reurl.cc/jaq6D1",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.nanliugroup.com/upload-files/finance/investor/20260514P_OPEN_Chinese_.pdf",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -5437,7 +5479,7 @@
    "date": "2026-12-16",
    "time": "14:00",
    "market": "上櫃",
-   "industry": null,
+   "industry": "電子零組件業",
    "host": null,
    "host_source": null,
    "place": "TPEx櫃買中心(大都市國際中心大樓) 臺北市中正區羅斯福路二段100號11樓",
@@ -5447,17 +5489,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/547520261216E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://vimeopro.com/tpex/investorcompany/video/1255740828",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": null,
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -5530,7 +5573,7 @@
    "date": "2026-12-16",
    "time": "14:00",
    "market": "上櫃",
-   "industry": null,
+   "industry": "生技醫療業",
    "host": "富邦證券",
    "host_source": "mops_summary",
    "place": "犇亞國際會議中心206會議室 (台北市松山區復興北路99號2樓)",
@@ -5540,17 +5583,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/417420261216E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.youtube.com/watch?v=ObprDpuHLh4",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.obipharma.com/zh-hant/events/",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -5561,7 +5605,7 @@
    "date": "2026-12-16",
    "time": "14:00",
    "market": "上市",
-   "industry": null,
+   "industry": "生技醫療業",
    "host": null,
    "host_source": null,
    "place": "台北市內湖區行愛路88號",
@@ -5571,17 +5615,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/416420261214E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.chcg.com/investor-events/",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.chcg.com/investor-events/",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -5592,7 +5637,7 @@
    "date": "2026-12-16",
    "time": "14:00",
    "market": "上櫃",
-   "industry": null,
+   "industry": "生技醫療業",
    "host": "第一金證券",
    "host_source": "mops_summary",
    "place": "台北市中山區長安東路一段22號",
@@ -5602,17 +5647,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/416120261215E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.youtube.com/watch?v=0qrfYNMaxFE",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.bioptik.com.tw",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -5840,7 +5886,7 @@
    "date": "2026-12-16",
    "time": "14:00",
    "market": "上市",
-   "industry": null,
+   "industry": "紡織纖維",
    "host": null,
    "host_source": null,
    "place": "臺南市麻豆區埤頭里工業路227號",
@@ -5850,17 +5896,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/141420261216E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.youtube.com/watch?v=ji1kdcoUc9Y",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.tungho.com.tw/index.php?option=module&lang=cht&task=pageinfo&id=2335&index=1",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -5964,7 +6011,7 @@
    "date": "2026-12-16",
    "time": "13:30",
    "market": "上市",
-   "industry": null,
+   "industry": "通信網路業",
    "host": "兆豐證券",
    "host_source": "mops_summary",
    "place": "兆豐證券總公司(台北市忠孝東路二段95號13F)",
@@ -5974,17 +6021,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/245520261215E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.vpec.com.tw/vpec/hmanager/hmanager_c/files/fck_files/media/20261216.mp4",
+    "kind": "mp4",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.vpec.com.tw",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "pending",
    "detail": null,
    "summarized": false
   },
@@ -9853,18 +9901,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/201420261209E001.pdf"
    },
    "video": {
-    "url": "https://youtu.be/Ucex0lqgXyY",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.chsteel.com.tw/cg/ss_note.html",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -9979,18 +10026,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/352720261210E001.pdf"
    },
    "video": {
-    "url": "https://youtu.be/XWOF30QzzL4",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.mblock.com.tw/zh-tw/investordetail/4/1",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -10292,18 +10338,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/336320261209E001.pdf"
    },
    "video": {
-    "url": "https://www.youtube.com/watch?v=LwGex5Ge9T0",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": null,
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -10324,18 +10369,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/317820261210E001.pdf"
    },
    "video": {
-    "url": "https://www.gongin.com.tw/E/E02-1.php",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": null,
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -10511,18 +10555,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/201320261209E001.pdf"
    },
    "video": {
-    "url": "https://youtu.be/-BJsI2I8J3E",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.cssc.com.tw/shareowner/index.htm",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -10543,18 +10586,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/181720261210E001.pdf"
    },
    "video": {
-    "url": "https://www.youtube.com/watch?v=KOxQDnO7kic",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.caesar.com.tw/page/Institutionalinvestorconference",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -11044,18 +11086,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/210620261209E001.pdf"
    },
    "video": {
-    "url": "https://youtu.be/cVsl7miTlMk?si=NLMk3wA8CBOzTuko",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.esg.kenda.com.tw/%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -11263,18 +11304,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/335720261209E001.pdf"
    },
    "video": {
-    "url": "https://www.youtube.com/watch?v=bDjeX5-ls0Y",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.tai-tech.com.tw/data-113855",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -11388,18 +11428,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/203420261210E002.pdf"
    },
    "video": {
-    "url": "https://www.youtube.com/watch?v=X4sxpluLJbM",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.ycinox.com/ir-233-01-2026",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -11544,18 +11583,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/617620261208E001.pdf"
    },
    "video": {
-    "url": "https://youtu.be/NOoMT9cPl3M",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.radiant.com.tw",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -11700,18 +11738,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/551220261209E001.pdf"
    },
    "video": {
-    "url": "https://youtu.be/UPSue0AvVy4",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": null,
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -11763,18 +11800,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/893220261209E001.pdf"
    },
    "video": {
-    "url": "https://drive.google.com/drive/folders/1ushehqkI9DQO0MSTu7egUkxOyq4FQGV6",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": null,
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -11826,18 +11862,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/782720261209E001.pdf"
    },
    "video": {
-    "url": "https://youtu.be/bg5mHI4LqtM",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.hanchorbio.com/investors/shareholders/briefing/",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -11920,18 +11955,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/618220261209E001.pdf"
    },
    "video": {
-    "url": "https://youtu.be/gbNy13_Ce-U",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.waferworks.com/tw/",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -12386,18 +12420,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/668420261209E001.pdf"
    },
    "video": {
-    "url": "https://www.algoltek.com.tw/investor-104-113-page200",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": null,
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -12449,18 +12482,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/527220261209E001.pdf"
    },
    "video": {
-    "url": "https://www.youtube.com/watch?v=At3EOoLWIrg",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.amiccom.com.tw",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
@@ -12605,18 +12637,17 @@
     "en": null
    },
    "video": {
-    "url": "https://youtu.be/-ncfnUFEMU4",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.geetech.com.tw",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": false,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
