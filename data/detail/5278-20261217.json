@@ -2,7 +2,7 @@
  "id": "5278-20261217",
  "model": {
   "asr": "faster-whisper-medium",
-  "llm": null
+  "llm": "gemini-3.5-flash-lite"
  },
  "generated_at": "2026-12-17T21:47:47+08:00",
  "audio_duration_s": 1079.1,
@@ -16,10 +16,50 @@
  },
  "rtf": 1.952,
  "char_count": 2395,
- "highlights": [],
- "financials": [],
- "outlook": [],
- "qa": [],
+ "highlights": [
+  {
+   "text": "上半年前三季還有十一月的獲利狀況都已經比去年好多了，今年一到十一月的獲利超越去年同期26.3%。",
+   "ts": "00:01:30"
+  },
+  {
+   "text": "前三季累積的EPS是1.26億元，超越去年的1.0億元。",
+   "ts": "00:01:59"
+  }
+ ],
+ "financials": [
+  {
+   "label": "一到十一月獲利超越去年同期",
+   "value": "+26.3%",
+   "src": "逐字稿 00:01:42"
+  },
+  {
+   "label": "前三季累積的EPS",
+   "value": "1.26億元",
+   "src": "逐字稿 00:01:59"
+  },
+  {
+   "label": "去年累積的EPS",
+   "value": "1.0億元",
+   "src": "逐字稿 00:01:59"
+  }
+ ],
+ "outlook": [
+  {
+   "text": "未來展望是三大部分，第一個是AI設置，在交友聊天引入AI的部分，分析個人資料與提供聊天的建議，讓第一關更容易。",
+   "ts": "00:15:19"
+  },
+  {
+   "text": "寵物保健的部分預期是明年第一季就往原廠加成品的機會去上線。",
+   "ts": "00:17:23"
+  }
+ ],
+ "qa": [
+  {
+   "q": "想要請問寵物法件的部分,這個部分是規劃什麼時候開始",
+   "a": "所以預期是明年第一季就往原廠加成品的機會 去上線",
+   "ts": "00:17:23"
+  }
+ ],
  "transcript": [
   {
    "speaker": "發言人",
@@ -1408,5 +1448,25 @@
   "homophone": true,
   "fixstats": {},
   "dropped_segments": 0
- }
+ },
+ "sections_meta": {
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-17T23:46:43+08:00",
+  "calls": 1,
+  "retries": 0,
+  "seconds": 11.9,
+  "in_tokens": 4150,
+  "out_tokens": 478,
+  "financials_in": 3,
+  "financials_kept": 3,
+  "financials_dropped": [],
+  "highlights_dropped": [],
+  "text_numbers_unverified": 0,
+  "shortfall": [
+   "重點2",
+   "財務3",
+   "問答1"
+  ]
+ },
+ "sections_note": "重點／財務／展望／問答由 AI（gemini-3.5-flash-lite）依簡報與逐字稿整理；財務與重點數字已比對原文（含億／百萬／萬／千元換算），對不上的已剔除。逐字稿為語音辨識，專有名詞可能有誤。 這次列出的項目偏少，未再重送。"
 }
