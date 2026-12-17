@@ -1,0 +1,238 @@
+{
+ "id": "2706-20261217",
+ "model": {
+  "asr": "faster-whisper-medium",
+  "llm": "gemini-3.5-flash-lite"
+ },
+ "generated_at": "2026-12-18T07:42:20+08:00",
+ "audio_duration_s": 468.2,
+ "timing": {
+  "download_s": 6.6,
+  "extract_s": 0.7,
+  "glossary_s": 1.4,
+  "transcribe_s": 39.7,
+  "postprocess_s": 0.2,
+  "total_s": 48.6
+ },
+ "rtf": 0.085,
+ "char_count": 346,
+ "highlights": [],
+ "financials": [
+  {
+   "label": "資產總計",
+   "value": "137,000元、141,000元",
+   "src": "逐字稿 00:04:32"
+  }
+ ],
+ "outlook": [],
+ "qa": [],
+ "transcript": [
+  {
+   "speaker": "發言人",
+   "ts": "00:00:01",
+   "start": 1.78,
+   "end": 9.78,
+   "zh": "第一大飯店2026年法人說明會開始,現在請本公司徐董事長致詞。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:09",
+   "start": 9.78,
+   "end": 27.22,
+   "zh": "各位女士先生午安,非常謝謝各位服農來參加本公司2026年首度舉辦之法說會。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:27",
+   "start": 27.22,
+   "end": 33.22,
+   "zh": "現在請本公司財務部高益選顧李維",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:33",
+   "start": 33.22,
+   "end": 35.22,
+   "zh": "各位來做簡報",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:35",
+   "start": 35.22,
+   "end": 49.33,
+   "zh": "大家好 現在為各位做簡報",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:49",
+   "start": 49.33,
+   "end": 87.7,
+   "zh": "今天的簡報大致本飯店於施設歷史之1991年",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:27",
+   "start": 87.7,
+   "end": 147.06,
+   "zh": "本飯店坐落於雲南 本飯店有美食 世界各地人",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:02:27",
+   "start": 147.06,
+   "end": 201.45,
+   "zh": "隨著疫情逐漸有顯著在中地區旅遊分析山",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:21",
+   "start": 201.45,
+   "end": 213.85,
+   "zh": "出入境人數不過115年",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:33",
+   "start": 213.85,
+   "end": 230.42,
+   "zh": "入境人數增加百分之1.5%",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:50",
+   "start": 230.42,
+   "end": 239.29,
+   "zh": "本飯店客用從mubing圖為本飯店統計",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:59",
+   "start": 239.29,
+   "end": 272.6,
+   "zh": "mubing概況1與沙斯貴公司旅館業前三季每股",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:04:32",
+   "start": 272.6,
+   "end": 365.04,
+   "zh": "資產總計為137,000元 141,000元",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:06:05",
+   "start": 365.04,
+   "end": 403.5,
+   "zh": "百分之1前三季稅前季持續",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:06:43",
+   "start": 403.5,
+   "end": 440.47,
+   "zh": "對剛才的簡報不知道有提問沒有",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:20",
+   "start": 440.47,
+   "end": 442.47,
+   "zh": "如果沒有人提問",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:22",
+   "start": 442.47,
+   "end": 446.47,
+   "zh": "本次保守會到此圓滿結束",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:26",
+   "start": 446.47,
+   "end": 449.47,
+   "zh": "感謝各位女士先生的力靈",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:29",
+   "start": 449.47,
+   "end": 455.47,
+   "zh": "慶祝各位女士先生身體健康 業績嘲諷",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:35",
+   "start": 455.47,
+   "end": 456.47,
+   "zh": "謝謝",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:36",
+   "start": 456.47,
+   "end": 462.89,
+   "zh": "本公司2026年法訴會完畢",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:42",
+   "start": 462.89,
+   "end": 464.89,
+   "zh": "謝謝各位女士先生蒞臨",
+   "en": null
+  }
+ ],
+ "pipeline": {
+  "prompt": "第一店法說會。Safe Harbor Statement、EPS、YoY、QoQ、營收、毛利率、營業利益、稅後淨利、每股盈餘、季增、年增、展望。",
+  "hotwords": "第一店 Safe Harbor Statement EPS YoY QoQ 營收 毛利率 營業利益 稅後淨利 每股盈餘 季增 年增 展望",
+  "opencc": "s2tw+臺->台",
+  "company_file": false,
+  "termfix_global": 17,
+  "termfix_company": 0,
+  "homophone": true,
+  "fixstats": {},
+  "dropped_segments": 0
+ },
+ "sections_meta": {
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-18T07:42:22+08:00",
+  "calls": 1,
+  "retries": 0,
+  "seconds": 1.7,
+  "in_tokens": 1122,
+  "out_tokens": 91,
+  "financials_in": 1,
+  "financials_kept": 1,
+  "financials_dropped": [],
+  "highlights_dropped": [],
+  "text_numbers_unverified": 0,
+  "shortfall": [
+   "重點0",
+   "財務1",
+   "問答0"
+  ]
+ },
+ "sections_note": "重點／財務／展望／問答由 AI（gemini-3.5-flash-lite）依簡報與逐字稿整理；財務與重點數字已比對原文（含億／百萬／萬／千元換算），對不上的已剔除。逐字稿為語音辨識，專有名詞可能有誤。 這次列出的項目偏少，未再重送。"
+}
