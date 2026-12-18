@@ -20,7 +20,7 @@
  "financials": [
   {
    "label": "資產總計",
-   "value": "137,000元、141,000元",
+   "value": "137,000元 141,000元",
    "src": "逐字稿 00:04:32"
   }
  ],
@@ -217,10 +217,10 @@
  },
  "sections_meta": {
   "model": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-18T07:42:22+08:00",
-  "calls": 1,
-  "retries": 0,
-  "seconds": 1.7,
+  "generated_at": "2026-12-18T13:04:26+08:00",
+  "calls": 2,
+  "retries": 1,
+  "seconds": 31.7,
   "in_tokens": 1122,
   "out_tokens": 91,
   "financials_in": 1,
