@@ -4286,9 +4286,9 @@
    "held": true,
    "has_video": true,
    "has_slides": true,
-   "transcript_status": "pending",
-   "detail": null,
-   "summarized": false
+   "transcript_status": "done",
+   "detail": "detail/4530-20261218.json",
+   "summarized": true
   },
   {
    "id": "4526-20261218",
@@ -4317,9 +4317,9 @@
    "held": true,
    "has_video": true,
    "has_slides": true,
-   "transcript_status": "pending",
-   "detail": null,
-   "summarized": false
+   "transcript_status": "done",
+   "detail": "detail/4526-20261218.json",
+   "summarized": true
   },
   {
    "id": "4142-20261218",
@@ -4379,9 +4379,9 @@
    "held": true,
    "has_video": true,
    "has_slides": false,
-   "transcript_status": "pending",
-   "detail": null,
-   "summarized": false
+   "transcript_status": "done",
+   "detail": "detail/3631-20261218.json",
+   "summarized": true
   },
   {
    "id": "3530-20261218",
@@ -4441,9 +4441,9 @@
    "held": true,
    "has_video": true,
    "has_slides": true,
-   "transcript_status": "pending",
-   "detail": null,
-   "summarized": false
+   "transcript_status": "done",
+   "detail": "detail/3362-20261218.json",
+   "summarized": true
   },
   {
    "id": "3349-20261218",
