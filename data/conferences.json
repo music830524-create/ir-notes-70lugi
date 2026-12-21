@@ -3816,7 +3816,7 @@
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/6217-20261221.json",
-   "summarized": false
+   "summarized": true
   },
   {
    "id": "1565-20261221",
@@ -4033,7 +4033,7 @@
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/4128-20261221.json",
-   "summarized": false
+   "summarized": true
   },
   {
    "id": "3379-20261221",
