@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:36:06+00:00",
+ "generated_at": "2026-12-21T05:44:10+00:00",
  "sources": [
   "TWSE WebPro 影音 categoryId 148/101 的 mp4，170 為站外連結",
   "MOPS 法人說明會公告 (t100sb02_1，行事曆與簡報，不含影片)"
@@ -120,6 +120,37 @@
     "source": null
    },
    "website": "https://www.asrockrack.com/general/Investor.tw.asp?cat=Finance",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6951-20261228",
+   "code": "6951",
+   "name": "青新-創",
+   "date": "2026-12-28",
+   "time": "14:30",
+   "market": "上市",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "臺灣證券交易所1樓資訊展示中心(台北市信義路五段7號101大樓)",
+   "mops_summary": "本公司受邀參加臺灣證券交易所舉辦之創新板公司法人說明會，說明本公司近期之營運成果與未來展望。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.chin-hsin.com.tw/Investor/EarningCall",
    "in_mops": true,
    "in_twse_vod": false,
    "held": false,
@@ -657,6 +688,68 @@
    "summarized": false
   },
   {
+   "id": "5251-20261223",
+   "code": "5251",
+   "name": "天鉞電",
+   "date": "2026-12-23",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "兆豐證券",
+   "host_source": "mops_summary",
+   "place": "線上法人說明會",
+   "mops_summary": "本公司受邀參加兆豐證券舉辦之線上法人說明會，說明本公司營運概況。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.secufirst.com.tw/pages/investor-conference",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "5223-20261223",
+   "code": "5223",
+   "name": "安力-KY",
+   "date": "2026-12-23",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "第一金證券",
+   "host_source": "mops_summary",
+   "place": "線上法人說明會",
+   "mops_summary": "本公司受邀參加第一金證券舉辦支線上法人說明會,會議中說明本公司營運概況",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.anli-group.com/investor-meetings/2026",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
    "id": "4747-20261223",
    "code": "4747",
    "name": "強生*",
@@ -750,6 +843,37 @@
    "summarized": false
   },
   {
+   "id": "1903-20261223",
+   "code": "1903",
+   "name": "士紙",
+   "date": "2026-12-23",
+   "time": "14:30",
+   "market": "上市",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "臺灣證券交易所1樓資訊展示中心(台北市信義路五段7號)",
+   "mops_summary": "公司簡介及營運報告",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.shihlin.com.tw/stock_information.html",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
    "id": "1784-20261223",
    "code": "1784",
    "name": "訊聯",
@@ -771,6 +895,37 @@
     "source": null
    },
    "website": "https://www.bionetcorp.com/article?ac_id=32&ac_sub_id=35&a_id=39",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "8423-20261223",
+   "code": "8423",
+   "name": "保綠-KY",
+   "date": "2026-12-23",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "台新證券",
+   "host_source": "mops_summary",
+   "place": "桃園市新屋區永福路800號一樓會議室。",
+   "mops_summary": "本公司受邀台新綜合證券舉辦線上法人說明會，於會中就公司營運狀況說明。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://pgr.com.tw",
    "in_mops": true,
    "in_twse_vod": false,
    "held": false,
@@ -1432,6 +1587,37 @@
    "summarized": false
   },
   {
+   "id": "4755-20261222",
+   "code": "4755",
+   "name": "三福化",
+   "date": "2026-12-22",
+   "time": "14:30",
+   "market": "上市",
+   "industry": null,
+   "host": "第一金證券",
+   "host_source": "mops_summary",
+   "place": "線上法人說明會",
+   "mops_summary": "本公司受邀參加第一金證券舉辦之線上法人說明會 會議中說明本公司財務暨營運概況",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.sfchem.com.tw/",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
    "id": "4540-20261222",
    "code": "4540",
    "name": "全球傳動",
@@ -1644,6 +1830,37 @@
    "held": false,
    "has_video": false,
    "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "8942-20261222",
+   "code": "8942",
+   "name": "森鉅",
+   "date": "2026-12-22",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "線上會議",
+   "mops_summary": "受邀參加",
+   "slides": {
+    "zh": "https://mopsov.twse.com.tw/nas/STR/894220261221M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/894220261221E001.pdf"
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -1949,6 +2166,37 @@
     "source": null
    },
    "website": "https://www.fdc-i.com/investor/shareholders/",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "1710-20261222",
+   "code": "1710",
+   "name": "東聯",
+   "date": "2026-12-22",
+   "time": "14:00",
+   "market": "上市",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "視訊會議",
+   "mops_summary": "說明公司營運情形，相關訊息請參閱本公司網站。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.oucc.com.tw/investor-77-page100",
    "in_mops": true,
    "in_twse_vod": false,
    "held": false,
@@ -6564,7 +6812,7 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/225020261217E001.pdf"
    },
    "video": {
-    "url": "https://irconference.twse.com.tw/2250_7_20261217_en.mp4",
+    "url": "https://irconference.twse.com.tw/2250_7_20261217_ch.mp4",
     "kind": "mp4",
     "source": "twse_vod"
    },
