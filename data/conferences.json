@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:29:35+00:00",
+ "generated_at": "2026-12-23T02:24:23+00:00",
  "sources": [
   "TWSE WebPro 影音 categoryId 148/101 的 mp4，170 為站外連結",
   "MOPS 法人說明會公告 (t100sb02_1，行事曆與簡報，不含影片)"
@@ -683,6 +683,37 @@
    "held": false,
    "has_video": false,
    "has_slides": true,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "5530-20261224",
+   "code": "5530",
+   "name": "龍巖",
+   "date": "2026-12-24",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "兆豐證券",
+   "host_source": "mops_summary",
+   "place": "台北市忠孝東路二段95號 (兆豐證券總公司)",
+   "mops_summary": "本公司受邀參加由兆豐證券舉行之投資座談，向機構投資人介紹公司概況及115年第三季營運成果",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.lyls.com.tw/sitePage/investorrelations",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
