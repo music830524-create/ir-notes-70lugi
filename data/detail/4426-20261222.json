@@ -1,0 +1,222 @@
+{
+ "id": "4426-20261222",
+ "model": {
+  "asr": "faster-whisper-medium",
+  "llm": "gemini-3.5-flash-lite"
+ },
+ "generated_at": "2026-12-23T10:31:39+08:00",
+ "audio_duration_s": 129.6,
+ "timing": {
+  "download_s": 195.9,
+  "extract_s": 0.4,
+  "glossary_s": 0.0,
+  "transcribe_s": 138.4,
+  "postprocess_s": 0.2,
+  "total_s": 334.9
+ },
+ "rtf": 1.068,
+ "char_count": 283,
+ "highlights": [],
+ "financials": [
+  {
+   "label": "2026年 Q3 每股盈餘",
+   "value": "負 0.12 元",
+   "src": "逐字稿 00:00:37"
+  },
+  {
+   "label": "2026年 1-9月 每股盈餘",
+   "value": "負 0.91 元",
+   "src": "逐字稿 00:00:58"
+  }
+ ],
+ "outlook": [],
+ "qa": [],
+ "transcript": [
+  {
+   "speaker": "發言人",
+   "ts": "00:00:03",
+   "start": 3.25,
+   "end": 10.87,
+   "zh": "那,我們今天, 對! 開始26年的法人說明會。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:10",
+   "start": 10.87,
+   "end": 21.57,
+   "zh": "目前的公司概況是二十七年二七藝跟去年五藝。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:21",
+   "start": 21.57,
+   "end": 23.57,
+   "zh": "下一樣。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:23",
+   "start": 23.57,
+   "end": 27.85,
+   "zh": "那,我們主要產品還是在那個認知網步沒有差別。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:27",
+   "start": 27.85,
+   "end": 29.85,
+   "zh": "下一樣。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:29",
+   "start": 29.85,
+   "end": 34.77,
+   "zh": "那,接下來跟大家報告的是那個近期的水藝概況。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:34",
+   "start": 34.77,
+   "end": 37.53,
+   "zh": "下一樣。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:37",
+   "start": 37.53,
+   "end": 42.53,
+   "zh": "這是 Q3 單季的損益表",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:42",
+   "start": 42.53,
+   "end": 45.53,
+   "zh": "2026 年 Q3 的時候",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:45",
+   "start": 45.53,
+   "end": 49.53,
+   "zh": "每股盈餘是負的 0.12 元",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:49",
+   "start": 49.53,
+   "end": 58.95,
+   "zh": "比去年同期 QoQ 有在收斂",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:58",
+   "start": 58.95,
+   "end": 62.95,
+   "zh": "2026 年 1 到 9 月跟去年同期相較的話",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:02",
+   "start": 62.95,
+   "end": 67.95,
+   "zh": "每股盈餘負的 0.91 元跟上期相比",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:07",
+   "start": 67.95,
+   "end": 80.05,
+   "zh": "合併資產部代表 周傳存貨收款天數",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:20",
+   "start": 80.05,
+   "end": 89.7,
+   "zh": "期末限定月額約1億3千多萬",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:29",
+   "start": 89.7,
+   "end": 94.69,
+   "zh": "歷年的營收資料",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:34",
+   "start": 94.69,
+   "end": 99.69,
+   "zh": "整體營收約7億多",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:39",
+   "start": 99.69,
+   "end": 102.69,
+   "zh": "跟去年同期相比較",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:42",
+   "start": 102.69,
+   "end": 115.06,
+   "zh": "利益 稅後淨利 每股盈餘 每股盈餘 每股盈餘 每股盈餘 每股盈餘 每股盈餘",
+   "en": null
+  }
+ ],
+ "pipeline": {
+  "prompt": "利勤法說會。Safe Harbor Statement、EPS、YoY、QoQ、營收、毛利率、營業利益、稅後淨利、每股盈餘、季增、年增、展望。",
+  "hotwords": "利勤 Safe Harbor Statement EPS YoY QoQ 營收 毛利率 營業利益 稅後淨利 每股盈餘 季增 年增 展望",
+  "opencc": "s2tw+臺->台",
+  "company_file": false,
+  "termfix_global": 17,
+  "termfix_company": 0,
+  "homophone": true,
+  "fixstats": {},
+  "dropped_segments": 0
+ },
+ "sections_meta": {
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-23T10:32:02+08:00",
+  "calls": 2,
+  "retries": 1,
+  "seconds": 22.3,
+  "in_tokens": 1040,
+  "out_tokens": 259,
+  "financials_in": 2,
+  "financials_kept": 2,
+  "financials_dropped": [],
+  "highlights_dropped": [
+   "2026年 Q3 每股盈餘為負 0.12 元，比去年同期 Q（原文找不到: 2026）",
+   "2026年 1 到 9 月每股盈餘為負 0.91 元。（原文找不到: 2026）"
+  ],
+  "text_numbers_unverified": 0,
+  "shortfall": [
+   "重點0",
+   "財務2",
+   "問答0"
+  ]
+ },
+ "sections_note": "重點／財務／展望／問答由 AI（gemini-3.5-flash-lite）依簡報與逐字稿整理；財務與重點數字已比對原文（含億／百萬／萬／千元換算），對不上的已剔除。逐字稿為語音辨識，專有名詞可能有誤。 這次列出的項目偏少，未再重送。"
+}
