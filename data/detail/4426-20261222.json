@@ -19,19 +19,14 @@
  "highlights": [],
  "financials": [
   {
-   "label": "2026年Q3每股盈餘",
-   "value": "負的 0.12 元",
+   "label": "2026年 Q3 每股盈餘",
+   "value": "負 0.12 元",
    "src": "逐字稿 00:00:37"
   },
   {
    "label": "2026年 1 到 9 月每股盈餘",
-   "value": "負的 0.91 元",
+   "value": "負 0.91 元",
    "src": "逐字稿 00:00:58"
-  },
-  {
-   "label": "歷年整體營收",
-   "value": "約 7 億多",
-   "src": "逐字稿 00:01:29"
   }
  ],
  "outlook": [],
@@ -203,23 +198,23 @@
  },
  "sections_meta": {
   "model": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-23T16:41:00+08:00",
+  "generated_at": "2026-12-23T19:31:43+08:00",
   "calls": 1,
   "retries": 0,
-  "seconds": 1.1,
+  "seconds": 1.3,
   "in_tokens": 1040,
-  "out_tokens": 314,
-  "financials_in": 3,
-  "financials_kept": 3,
+  "out_tokens": 260,
+  "financials_in": 2,
+  "financials_kept": 2,
   "financials_dropped": [],
   "highlights_dropped": [
-   "2026年Q3每股盈餘為負的 0.12 元，比去年同期 Qo（原文找不到: 2026）",
-   "2026年 1 到 9 月每股盈餘為負的 0.91 元。（原文找不到: 2026）"
+   "2026年 Q3 每股盈餘為負 0.12 元，比去年同期 Q（原文找不到: 2026）",
+   "2026年 1 到 9 月每股盈餘為負 0.91 元。（原文找不到: 2026）"
   ],
   "text_numbers_unverified": 0,
   "shortfall": [
    "重點0",
-   "財務3",
+   "財務2",
    "問答0"
   ]
  },
