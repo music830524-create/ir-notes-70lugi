@@ -2731,10 +2731,10 @@
  },
  "sections_meta": {
   "model": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-24T17:09:46+08:00",
+  "generated_at": "2026-12-25T00:22:35+08:00",
   "calls": 1,
   "retries": 0,
-  "seconds": 0.9,
+  "seconds": 5.0,
   "in_tokens": 7994,
   "out_tokens": 28,
   "financials_in": 0,
