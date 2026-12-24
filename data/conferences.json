@@ -1,10 +1,41 @@
 {
- "generated_at": "2026-12-24T00:24:47+00:00",
+ "generated_at": "2026-12-24T08:54:17+00:00",
  "sources": [
   "TWSE WebPro 影音 categoryId 148/101 的 mp4，170 為站外連結",
   "MOPS 法人說明會公告 (t100sb02_1，行事曆與簡報，不含影片)"
  ],
  "conferences": [
+  {
+   "id": "3027-20261231",
+   "code": "3027",
+   "name": "盛達",
+   "date": "2026-12-31",
+   "time": "15:00",
+   "market": "上市",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "https://cathay.webex.com/cathay/j.php?MTID=m981bfdab2b169bd52f73b4d7db864dae",
+   "mops_summary": "簡報本公司營運概況",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.esg.billion.com/investor/news",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
   {
    "id": "6205-20261230",
    "code": "6205",
@@ -68,6 +99,37 @@
    "summarized": false
   },
   {
+   "id": "6284-20261230",
+   "code": "6284",
+   "name": "佳邦",
+   "date": "2026-12-30",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "台新證券",
+   "host_source": "mops_summary",
+   "place": "台北市中山區建國北路一段96號B1(台證金融大樓)",
+   "mops_summary": "本公司受台新證券邀請，將於上述時間地點，向法人投資者說明本公司營運概況以及未來展望。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.inpaq.com.tw",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
    "id": "1103-20261230",
    "code": "1103",
    "name": "嘉泥",
@@ -89,6 +151,37 @@
     "source": null
    },
    "website": "https://www.chcgroup.com.tw/%e6%af%8f%e5%ad%a3%e7%87%9f%e9%81%8b-2026/",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "1474-20261229",
+   "code": "1474",
+   "name": "弘裕",
+   "date": "2026-12-29",
+   "time": "16:00",
+   "market": "上市",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "台北市信義區信義路五段7號1樓 (臺灣證券交易所資訊展示中心)",
+   "mops_summary": "本公司之產品發展與未來營運重點",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.textile-hy.com.tw/earnings",
    "in_mops": true,
    "in_twse_vod": false,
    "held": false,
@@ -161,6 +254,99 @@
    "summarized": false
   },
   {
+   "id": "3323-20261229",
+   "code": "3323",
+   "name": "加百裕",
+   "date": "2026-12-29",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "兆豐證券",
+   "host_source": "mops_summary",
+   "place": "線上法說會",
+   "mops_summary": "本公司受邀參加兆豐證券主辦之線上法說會，說明本公司之競爭利基及未來發展計畫",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://zh-tw.celxpert.com.tw/data_5937",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "2258-20261229",
+   "code": "2258",
+   "name": "鴻華先進-創",
+   "date": "2026-12-29",
+   "time": "14:30",
+   "market": "上市",
+   "industry": null,
+   "host": "福邦證券",
+   "host_source": "mops_summary",
+   "place": "台北市中正區忠孝西路一段6號7樓",
+   "mops_summary": "受邀參加福邦證券舉辦之法人說明會，就本公司已公開之財務業務資訊做說明。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.foxtronev.com/about-us/investor-relations",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "1805-20261229",
+   "code": "1805",
+   "name": "寶徠",
+   "date": "2026-12-29",
+   "time": "14:30",
+   "market": "上市",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "臺灣證券交易所-101大樓1樓資訊展示中心(台北市信義區信義路5段7號1樓)",
+   "mops_summary": "說明本公司營運概況及未來展望。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
    "id": "1735-20261229",
    "code": "1735",
    "name": "日勝化",
@@ -182,6 +368,37 @@
     "source": null
    },
    "website": "https://www.twemc.com",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "8103-20261229",
+   "code": "8103",
+   "name": "瀚荃",
+   "date": "2026-12-29",
+   "time": "14:00",
+   "market": "上市",
+   "industry": null,
+   "host": "群益金鼎證券",
+   "host_source": "mops_summary",
+   "place": "群益金鼎證券 15 樓會議室 (台北市松山區民生東路三段156號 15樓)",
+   "mops_summary": "本公司受邀參加群益金鼎證券舉辦之法人說明會,報告本公司115年第三季財務業務相關資訊",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.cvilux-group.com/zh-cht/investors/invest",
    "in_mops": true,
    "in_twse_vod": false,
    "held": false,
@@ -378,6 +595,37 @@
    "summarized": false
   },
   {
+   "id": "5324-20261228",
+   "code": "5324",
+   "name": "士開",
+   "date": "2026-12-28",
+   "time": "15:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "台新證券",
+   "host_source": "mops_summary",
+   "place": "Webex線上會議",
+   "mops_summary": "受邀參加台新證券舉辦之線上法人說明會",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://sldc.com.tw/investment/%e6%b3%95%e4%ba%ba%e8%aa%aa%e6%98%8e%e6%9c%83/",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
    "id": "7711-20261228",
    "code": "7711",
    "name": "永擎",
@@ -421,8 +669,8 @@
    "place": "臺灣證券交易所1樓資訊展示中心(台北市信義路五段7號101大樓)",
    "mops_summary": "本公司受邀參加臺灣證券交易所舉辦之創新板公司法人說明會，說明本公司近期之營運成果與未來展望。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/695120261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/695120261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -434,7 +682,7 @@
    "in_twse_vod": false,
    "held": false,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -533,6 +781,68 @@
    "summarized": false
   },
   {
+   "id": "5481-20261228",
+   "code": "5481",
+   "name": "新華",
+   "date": "2026-12-28",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "中國信託證券",
+   "host_source": "mops_summary",
+   "place": "線上法說會",
+   "mops_summary": "本公司受邀參加中國信託綜合證券(股)公司舉辦之線上法說會",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.sinotact.com/zh/",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "5288-20261228",
+   "code": "5288",
+   "name": "豐祥-KY",
+   "date": "2026-12-28",
+   "time": "14:30",
+   "market": "上市",
+   "industry": null,
+   "host": "德信證券",
+   "host_source": "mops_summary",
+   "place": "德信證券3樓研習教室 （台北市中正區新生南路一段50號3樓）",
+   "mops_summary": "本公司受邀參加德信綜合證券舉辦之法人說明會",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.eurocharm.com.tw/investors/investor-conference/",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
    "id": "3628-20261228",
    "code": "3628",
    "name": "盈正",
@@ -595,6 +905,68 @@
    "summarized": false
   },
   {
+   "id": "3485-20261228",
+   "code": "3485",
+   "name": "敘豐",
+   "date": "2026-12-28",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "富邦證券",
+   "host_source": "mops_summary",
+   "place": "台北市大安區仁愛路四段169號15樓(富邦金融中心)",
+   "mops_summary": "本公司受邀參加富邦證券(股)公司所舉辦之法人說明會， 說明本公司2026年第3季營業成果及未來營運展望。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.efm.com.tw/",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "2640-20261228",
+   "code": "2640",
+   "name": "大車隊",
+   "date": "2026-12-28",
+   "time": "14:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": "宏遠證券",
+   "host_source": "mops_summary",
+   "place": "台北市大安區信義路四段236號7樓(宏遠證券總公司702會議室)",
+   "mops_summary": "本公司受邀參加宏遠證券股份有限公司舉辦之法人說明會，並將於會中說明本公司之營運概況、財務及業務成果等相關資訊。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.55688.com.tw/investor-relations/financial-information#section4",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
    "id": "2492-20261228",
    "code": "2492",
    "name": "華新科",
@@ -616,6 +988,130 @@
     "source": null
    },
    "website": "https://www.passivecomponent.com",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6727-20261228",
+   "code": "6727",
+   "name": "亞泰金屬",
+   "date": "2026-12-28",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "凱基證券",
+   "host_source": "mops_summary",
+   "place": "線上法說會",
+   "mops_summary": "本公司受邀參加凱基證券舉辦之線上法人說明會，報告本公司營運狀況。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.asiametalinc.com/",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6692-20261228",
+   "code": "6692",
+   "name": "進能服",
+   "date": "2026-12-28",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "統一證券",
+   "host_source": "mops_summary",
+   "place": "webex線上會議",
+   "mops_summary": "本公司受邀參加統一證券舉辦線上法人說明會，說明營收概況及展望。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.acmepointes.com/zh-tw/investors/investor-briefings",
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "6550-20261228",
+   "code": "6550",
+   "name": "北極星藥業-KY",
+   "date": "2026-12-28",
+   "time": "14:00",
+   "market": "上市",
+   "industry": null,
+   "host": "國泰證券",
+   "host_source": "mops_summary",
+   "place": "https://cathay.webex.com/cathay/j.php?MTID=m787e46c8cc8f9ccf4db4119cbaad8ed9",
+   "mops_summary": "(1)本公司受邀參加國泰綜合證券舉辦之線上法人說明會，說明本公司營運概況。 (2)活動諮詢：國泰綜合證券杜副理，電話：02-7712-3961，E-mail：leo.du@cathaysec.com.tw。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "4192-20261228",
+   "code": "4192",
+   "name": "杏國",
+   "date": "2026-12-28",
+   "time": "14:00",
+   "market": "上櫃",
+   "industry": null,
+   "host": "國票證券",
+   "host_source": "mops_summary",
+   "place": "國票綜合證券股份有限公司 (台北市松山區南京東路五段188號15樓會議室)",
+   "mops_summary": "本公司受邀參加國票綜合證券舉辦之法人說明會，會中將說明公司之營運概況、財務及業務等相關資訊。",
+   "slides": {
+    "zh": null,
+    "en": null
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": "https://www.syncorebio.com/about/investor/法說會/",
    "in_mops": true,
    "in_twse_vod": false,
    "held": false,
@@ -731,8 +1227,8 @@
    "place": "臺南市仁德區仁義里中山路6號4樓(本公司會議室)",
    "mops_summary": "115年經營概況及未來展望",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/847720261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/847720261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -744,7 +1240,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -855,8 +1351,8 @@
    "place": "線上法說會",
    "mops_summary": "本公司受邀參加群益金鼎證券舉辦之線上法人說明會，說明公司營運成果以及未來展望。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/548920261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/548920261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -868,7 +1364,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -886,8 +1382,8 @@
    "place": "線上法說會。",
    "mops_summary": "本公司受邀參加元大證券舉辦之線上法人說明會， 報告本公司2026年第三季營運情形。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/370520261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/370520261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -899,7 +1395,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -1041,8 +1537,8 @@
    "place": "本公司受邀參加富邦證券舉辧之線上法人說明會",
    "mops_summary": "本公司受邀參加富邦證券舉辧之線上法人說明會",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/827720261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/827720261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -1054,7 +1550,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -1072,8 +1568,8 @@
    "place": "元大金控大樓(台北市敦化南路一段66號)六樓",
    "mops_summary": "本公司受邀參加元大證券舉辦之法人說明會， 說明公司營運概況資訊。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/693420261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/693420261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -1085,7 +1581,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -1166,8 +1662,8 @@
    "place": "台北市中正區忠孝西路一段6號7樓",
    "mops_summary": "受邀參加福邦證券舉辦之法人說明會，就本公司已公開之財務業務資訊說明。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/628320261224M002.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/628320261224E002.pdf"
    },
    "video": {
     "url": null,
@@ -1179,7 +1675,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -1197,8 +1693,8 @@
    "place": "台北市忠孝東路二段95號 (兆豐證券總公司)",
    "mops_summary": "本公司受邀參加由兆豐證券舉行之投資座談，向機構投資人介紹公司概況及115年第三季營運成果",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/553020261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/553020261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -1210,7 +1706,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -1228,8 +1724,8 @@
    "place": "線上法說會",
    "mops_summary": "本公司受邀參加兆豐證券舉辦之線上法人說明會，向投資人說明本公司之營運概況。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/536420261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/536420261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -1241,7 +1737,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -1383,8 +1879,8 @@
    "place": "線上法人說明會",
    "mops_summary": "受邀參加 本公司接受統一證券國際法人部邀請舉辦法人說明會， 說明本公司115年第三季公司營運狀況及產業前景。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/252420261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/252420261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -1396,7 +1892,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -1476,8 +1972,8 @@
    "place": "線上法人說明會",
    "mops_summary": "本公司115年度第三季營運成果及公司未來展望",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/811020261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/811020261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -1489,7 +1985,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -1600,8 +2096,8 @@
    "place": "台北市大安區敦化南路二段218號8樓",
    "mops_summary": "說明公司簡介、市場概況、經營實績及發展近況。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/666220261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/666220261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -1613,7 +2109,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -1662,8 +2158,8 @@
    "place": "線上法人說明會",
    "mops_summary": "本公司舉辦線上法人說明會，說明本公司財務暨營運報告。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/601520261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/601520261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -1675,7 +2171,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -1755,8 +2251,8 @@
    "place": "大眾財經大樓(高雄市前鎮區中山二路2號九樓之一)",
    "mops_summary": "本公司受邀台新證券舉辦之法人說明會，會中說明本公司簡介與營運現況。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/522220261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/522220261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -1768,7 +2264,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -1941,8 +2437,8 @@
    "place": "高雄市苓雅區新光路38號35樓",
    "mops_summary": "公司營運概況",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/307120261224M002.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/307120261224E002.pdf"
    },
    "video": {
     "url": null,
@@ -1954,7 +2450,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -1972,8 +2468,8 @@
    "place": "力特光電科技股份有限公司(桃園市平鎮區平東路659巷37號)",
    "mops_summary": "2026年前三季營運概況說明",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/305120261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/305120261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -1985,7 +2481,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -2034,8 +2530,8 @@
    "place": "新北市板橋區新站路16號14樓",
    "mops_summary": "本公司受邀參加115年12月24日亞東證券主辦之法人座談會，說明本公司115年 Q3營運與財務概況。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/290320261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/290320261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -2047,7 +2543,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -2096,8 +2592,8 @@
    "place": "線上法說會",
    "mops_summary": "公司營運狀況與經營結果說明",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/270220261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/270220261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -2109,7 +2605,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -2127,8 +2623,8 @@
    "place": "台灣證券交易所1F(資訊展示中心)",
    "mops_summary": "115年營運成果暨近期發展概況",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/261420261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/261420261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -2140,7 +2636,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -2158,8 +2654,8 @@
    "place": "新竹市科學園區工業東三路6號本公司會議室",
    "mops_summary": "公司營運狀況及財務報告",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/230520261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/230520261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -2171,7 +2667,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -2189,8 +2685,8 @@
    "place": "線上法說會",
    "mops_summary": "本公司受邀參加宏遠證券舉辦之線上法人說明會",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/368520261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/368520261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -2202,7 +2698,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -7066,8 +7562,8 @@
    "place": "富邦金融大樓(台北市仁愛路四段169號15樓)",
    "mops_summary": "本公司受邀參加富邦證券舉辦之法人說明會，說明本公司第三季業務與財務概況。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/156020261110M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/156020261110E001.pdf"
    },
    "video": {
     "url": null,
@@ -7079,7 +7575,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
@@ -7338,7 +7834,7 @@
   {
    "id": "3708-20261221",
    "code": "3708",
-   "name": "上緯控股",
+   "name": "上緯投控",
    "date": "2026-12-21",
    "time": "14:00",
    "market": "上市",
@@ -16167,8 +16663,8 @@
    "place": "福邦證券總公司14樓(台北市忠孝西路一段6號14樓)",
    "mops_summary": "本公司受邀參加福邦證券舉辦之法人說明會，向與會者說明本公司之營運及財務資訊。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/306220261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/306220261224E001.pdf"
    },
    "video": {
     "url": null,
@@ -16180,7 +16676,7 @@
    "in_twse_vod": false,
    "held": true,
    "has_video": false,
-   "has_slides": false,
+   "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/3062-20261211.json",
    "summarized": true
@@ -17841,8 +18337,8 @@
    "place": "新竹市科學園區研發二路3號-A101會議室",
    "mops_summary": "公告本公司受邀參加中信證券舉辦之法人說明會",
    "slides": {
-    "zh": "https://mopsov.twse.com.tw/nas/STR/246420261210M001.pdf",
-    "en": "https://mopsov.twse.com.tw/nas/STR/246420261210E001.pdf"
+    "zh": "https://mopsov.twse.com.tw/nas/STR/246420261224M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/246420261224E001.pdf"
    },
    "video": {
     "url": null,
