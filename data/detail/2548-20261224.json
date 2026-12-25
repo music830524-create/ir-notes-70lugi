@@ -1,0 +1,3124 @@
+{
+ "id": "2548-20261224",
+ "model": {
+  "asr": "faster-whisper-medium",
+  "llm": "gemini-3.5-flash-lite"
+ },
+ "generated_at": "2026-12-25T15:30:58+08:00",
+ "audio_duration_s": 2465.5,
+ "timing": {
+  "download_s": 19.4,
+  "extract_s": 1.6,
+  "glossary_s": 4.4,
+  "transcribe_s": 5027.8,
+  "postprocess_s": 0.3,
+  "total_s": 5053.6
+ },
+ "rtf": 2.039,
+ "char_count": 5904,
+ "highlights": [
+  {
+   "text": "2026年完工個案包含華固時代置地、華固上文林與華固一莊；其中華固時代置地已完銷，預計於明年的第一季認列。",
+   "ts": "00:03:32"
+  }
+ ],
+ "financials": [
+  {
+   "label": "2025營業收入",
+   "value": "18,238,702仟元",
+   "src": "簡報 p.3；逐字稿 00:01:08"
+  },
+  {
+   "label": "2025營業毛利",
+   "value": "5,147,712仟元",
+   "src": "簡報 p.3"
+  },
+  {
+   "label": "2025營業利益",
+   "value": "3,980,353仟元",
+   "src": "簡報 p.3"
+  },
+  {
+   "label": "2025本期淨利",
+   "value": "3,241,406仟元",
+   "src": "簡報 p.3"
+  },
+  {
+   "label": "2025稅後每股盈餘",
+   "value": "10.15元",
+   "src": "簡報 p.3"
+  },
+  {
+   "label": "2025營業毛利率",
+   "value": "28%",
+   "src": "簡報 p.3"
+  },
+  {
+   "label": "2025本期淨利率",
+   "value": "18%",
+   "src": "簡報 p.3"
+  },
+  {
+   "label": "3Q26營業收入",
+   "value": "7,780,871仟元",
+   "src": "簡報 p.3"
+  },
+  {
+   "label": "3Q26營業毛利",
+   "value": "2,110,574仟元",
+   "src": "簡報 p.3"
+  },
+  {
+   "label": "3Q26營業利益",
+   "value": "1,534,856仟元",
+   "src": "簡報 p.3"
+  },
+  {
+   "label": "3Q26本期淨利",
+   "value": "1,296,103仟元",
+   "src": "簡報 p.3"
+  },
+  {
+   "label": "3Q26稅後每股盈餘",
+   "value": "3.86元",
+   "src": "簡報 p.3"
+  },
+  {
+   "label": "3Q26營業毛利率",
+   "value": "27%",
+   "src": "簡報 p.3"
+  },
+  {
+   "label": "3Q26本期淨利率",
+   "value": "17%",
+   "src": "簡報 p.3"
+  }
+ ],
+ "outlook": [
+  {
+   "text": "現金股利發放目標未來3-4年發放率7-8成，且金額不低於5元。",
+   "ts": "00:01:46"
+  },
+  {
+   "text": "預期2027年房地產市場最壞的情況已經過去，將呈現溫和復甦的狀況。",
+   "ts": "00:11:46"
+  }
+ ],
+ "qa": [
+  {
+   "q": "每一年有沒有新一位的股利發放規劃？",
+   "a": "基本門檻是5元，會向董事會爭取具有競爭力的股利發放率。",
+   "ts": "00:10:51"
+  }
+ ],
+ "transcript": [
+  {
+   "speaker": "發言人",
+   "ts": "00:00:14",
+   "start": 14.67,
+   "end": 25.8,
+   "zh": "各位投資先進大家午安,歡迎參加華固建設股份有限公司的說明會。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:25",
+   "start": 25.8,
+   "end": 31.8,
+   "zh": "首先為各位介紹今天代表出現的經營團隊,歡迎周婉倩董事長特助。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:31",
+   "start": 31.8,
+   "end": 33.8,
+   "zh": "大家好,投資先進好。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:33",
+   "start": 33.8,
+   "end": 40.8,
+   "zh": "請王毅芬財會資深經理,以及洪曉薇財會股報專。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:40",
+   "start": 40.8,
+   "end": 46.8,
+   "zh": "劉晨 張先生針對成果報告簡報後再進行交流時間",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:46",
+   "start": 46.8,
+   "end": 50.8,
+   "zh": "現在我們有請經營團隊為我們進行簡報分享 謝謝",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:51",
+   "start": 51.8,
+   "end": 53.8,
+   "zh": "各位投資先請大家午安",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:53",
+   "start": 53.8,
+   "end": 56.8,
+   "zh": "首先非常感謝富邦證券",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:00:56",
+   "start": 56.8,
+   "end": 60.8,
+   "zh": "邀請華固建設舉辦第四季的法人說明會",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:00",
+   "start": 60.8,
+   "end": 63.8,
+   "zh": "今天主要內容包括我們的營運成果",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:03",
+   "start": 63.8,
+   "end": 65.8,
+   "zh": "還有我們個案的進度",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:05",
+   "start": 65.8,
+   "end": 68.8,
+   "zh": "還有房地市城的一個概況",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:08",
+   "start": 68.8,
+   "end": 83.24,
+   "zh": "Sala 수가Isao描述1.11%的avoir財務數據",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:23",
+   "start": 83.24,
+   "end": 91.0,
+   "zh": "現時為早期出現3.8億美元之內站在到10.9%",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:31",
+   "start": 91.0,
+   "end": 95.0,
+   "zh": "華固鬥中國wirtschaft rooms 華固易莊",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:36",
+   "start": 96.26,
+   "end": 98.0,
+   "zh": "任列五成",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:38",
+   "start": 98.34,
+   "end": 100.28,
+   "zh": "今年假期遼宜",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:40",
+   "start": 100.36,
+   "end": 102.28,
+   "zh": "只剩下一部分",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:42",
+   "start": 102.48,
+   "end": 105.04,
+   "zh": "其他更返任列完畢",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:46",
+   "start": 106.44,
+   "end": 108.2,
+   "zh": "鼓勵政策",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:49",
+   "start": 109.24,
+   "end": 110.88,
+   "zh": "採取第5合法",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:01:51",
+   "start": 111.04,
+   "end": 114.08,
+   "zh": "以每股配發5元新進鼓勵為基本目標",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:02:02",
+   "start": 122.08,
+   "end": 133.08,
+   "zh": "個案相較於上季,這季新增了一個文仔郡的環漢案",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:02:13",
+   "start": 133.08,
+   "end": 147.08,
+   "zh": "基地面積大約是1090平米,在福大的南側,靠近Costco很近,走路約5分鐘,還有河濱公園",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:02:27",
+   "start": 147.08,
+   "end": 157.32,
+   "zh": "divisor,97%",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:02:39",
+   "start": 159.6,
+   "end": 167.08,
+   "zh": "台中,提升各型案例",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:02:47",
+   "start": 167.08,
+   "end": 181.16,
+   "zh": "餘秀在建&儲備個案1990億 Mike Luo",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:01",
+   "start": 181.16,
+   "end": 184.72,
+   "zh": "餘秀在建1950億 Mike Luo",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:04",
+   "start": 184.72,
+   "end": 189.12,
+   "zh": "儲備個案1030億 Mike Luo",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:09",
+   "start": 189.12,
+   "end": 193.84,
+   "zh": "雙北市雙北市China",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:13",
+   "start": 193.84,
+   "end": 198.84,
+   "zh": "台中5個案子",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:18",
+   "start": 198.84,
+   "end": 206.22,
+   "zh": "產品主要是住宅 76.8%",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:26",
+   "start": 206.22,
+   "end": 212.22,
+   "zh": "接下來介紹逐年完工的個案名系",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:32",
+   "start": 212.22,
+   "end": 217.22,
+   "zh": "今年完工的個案是時代志帝尚文玲跟易莊",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:37",
+   "start": 217.22,
+   "end": 219.22,
+   "zh": "剛有跟各位先進說明",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:39",
+   "start": 219.22,
+   "end": 223.22,
+   "zh": "今年日列主要是尚文玲跟易莊",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:43",
+   "start": 223.22,
+   "end": 227.64,
+   "zh": "中東高手時代制Date它已經完銷了。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:47",
+   "start": 227.64,
+   "end": 236.02,
+   "zh": "它會在明年的第1個個第1季的時候再認帽 Oscar.",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:56",
+   "start": 236.02,
+   "end": 239.88,
+   "zh": "2027 Director always be a little bit later in the Indonesia Mount University kidnapped",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:03:59",
+   "start": 239.88,
+   "end": 243.06,
+   "zh": "金牌銅諦和木碳 EPS DunHuaDouGeng SongYongLu",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:04:03",
+   "start": 243.06,
+   "end": 249.54,
+   "zh": "�",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:04:09",
+   "start": 249.54,
+   "end": 257.64,
+   "zh": "pulseswilthecastiet faulty",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:04:32",
+   "start": 272.26,
+   "end": 277.72,
+   "zh": "YangBei TaiShanFuDa WenZaiZhenHuanHan JuneDaXinDian YangBei TaiShanFuDask",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:04:37",
+   "start": 277.72,
+   "end": 282.3,
+   "zh": "Yanho Luo dispon在Q4上",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:04:42",
+   "start": 282.36,
+   "end": 284.9,
+   "zh": "Yanho Luo 英國 Okinawa,新加坡",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:04:44",
+   "start": 284.92,
+   "end": 295.16,
+   "zh": "Yanho Luo Eunce",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:04:55",
+   "start": 295.16,
+   "end": 299.92,
+   "zh": "Eunce Lin Sometimes",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:04:59",
+   "start": 299.92,
+   "end": 309.92,
+   "zh": "錯誤、錯誤、錯誤、錯誤、錯誤、錯誤、旋轉錯誤、錯誤。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:05:09",
+   "start": 309.92,
+   "end": 319.92,
+   "zh": "之後,在她們一個小資產的賣戶戰略變化的時候,",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:05:19",
+   "start": 319.92,
+   "end": 326.96,
+   "zh": "Lonnyhuman麗 Snagmellow YiXiT eigentlich應該是點名按照移民的世界運動排名安ce。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:05:26",
+   "start": 326.96,
+   "end": 337.0,
+   "zh": "這次復元希望全名在特色平台從張國劍肥豐的 Fifty Flow Air Pro Broadcast的中央國際社會網絡與網路公ệ招架上文章。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:05:37",
+   "start": 337.0,
+   "end": 344.96,
+   "zh": "並且希望全電視音友分享為整體視頻流動其實與現在為緊密達到最佳性地寫的文章。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:05:44",
+   "start": 344.96,
+   "end": 374.96,
+   "zh": "LanFeng SunNuo Lu",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:06:14",
+   "start": 374.96,
+   "end": 377.79,
+   "zh": "Y4 Y5",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:06:17",
+   "start": 377.79,
+   "end": 377.95,
+   "zh": "Y5",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:06:17",
+   "start": 377.95,
+   "end": 379.55,
+   "zh": "Y5",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:06:19",
+   "start": 379.55,
+   "end": 381.19,
+   "zh": "Y7",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:06:21",
+   "start": 381.27,
+   "end": 383.37,
+   "zh": "Y5",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:06:23",
+   "start": 383.37,
+   "end": 386.59,
+   "zh": "Y7",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:06:26",
+   "start": 386.59,
+   "end": 389.07,
+   "zh": "Y8",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:06:29",
+   "start": 389.07,
+   "end": 393.47,
+   "zh": "Y8",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:06:33",
+   "start": 393.47,
+   "end": 396.75,
+   "zh": "YSC unlimited Y05 Shenzhen",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:06:47",
+   "start": 407.97,
+   "end": 416.57,
+   "zh": "YSC Q4 央北二岸",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:06:56",
+   "start": 416.61,
+   "end": 420.97,
+   "zh": "DX二岸14張公園",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:00",
+   "start": 420.97,
+   "end": 423.69,
+   "zh": "我們也是看好這個基地的發展",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:03",
+   "start": 423.69,
+   "end": 425.09,
+   "zh": "未來我們覺得有機會",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:05",
+   "start": 425.09,
+   "end": 428.89,
+   "zh": "就是朝上三位數字來做銷售",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:08",
+   "start": 428.89,
+   "end": 432.57,
+   "zh": "有關於2028年",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:12",
+   "start": 432.57,
+   "end": 434.29,
+   "zh": "然後之後的要推的案子",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:14",
+   "start": 434.29,
+   "end": 436.37,
+   "zh": "就提供先進來做參考",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:16",
+   "start": 436.37,
+   "end": 441.37,
+   "zh": "這個部分是有關我們個案",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:21",
+   "start": 441.37,
+   "end": 445.29,
+   "zh": "執行的一個時程表",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:25",
+   "start": 445.29,
+   "end": 448.41,
+   "zh": "所以大概可以對應個案",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:28",
+   "start": 448.41,
+   "end": 451.29,
+   "zh": "numbers about to be done",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:31",
+   "start": 451.89,
+   "end": 459.44,
+   "zh": "Foreigners",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:39",
+   "start": 459.48,
+   "end": 463.12,
+   "zh": "phase  nurse",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:43",
+   "start": 463.2,
+   "end": 465.72,
+   "zh": "take the",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:46",
+   "start": 466.44,
+   "end": 467.08,
+   "zh": "first",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:47",
+   "start": 467.84,
+   "end": 469.96,
+   "zh": "ady",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:50",
+   "start": 470.0,
+   "end": 474.88,
+   "zh": "E",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:54",
+   "start": 474.88,
+   "end": 475.52,
+   "zh": "U",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:55",
+   "start": 475.96,
+   "end": 479.68,
+   "zh": "A",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:07:59",
+   "start": 479.68,
+   "end": 481.68,
+   "zh": "TwetomDunHuiTing前七層-下層",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:08:01",
+   "start": 481.68,
+   "end": 483.68,
+   "zh": "現在卡 BoysdunTing版本",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:08:03",
+   "start": 483.68,
+   "end": 485.68,
+   "zh": "不是特別為了 cupcake TMS",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:08:05",
+   "start": 485.68,
+   "end": 487.68,
+   "zh": "加上Texas",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:08:07",
+   "start": 487.68,
+   "end": 489.68,
+   "zh": "一般是為了抹茶",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:08:09",
+   "start": 489.68,
+   "end": 490.84,
+   "zh": "如果是空降",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:08:10",
+   "start": 490.84,
+   "end": 508.38,
+   "zh": "那MAYBE",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:08:28",
+   "start": 508.38,
+   "end": 515.38,
+   "zh": "6度移轉月減8.8% 年增0.6%",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:08:35",
+   "start": 515.38,
+   "end": 521.38,
+   "zh": "預售屋市場目前10月大約4000件",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:08:41",
+   "start": 521.38,
+   "end": 527.38,
+   "zh": "成交量相較過去的成交量也偏低",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:08:47",
+   "start": 527.38,
+   "end": 534.62,
+   "zh": "這件事我們可以觀察北部的剩下的蒟蒻價值是新竹以北的房價",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:08:54",
+   "start": 534.82,
+   "end": 538.62,
+   "zh": "它是右呈,相較去年吧仍然是上漲",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:08:58",
+   "start": 538.84,
+   "end": 543.12,
+   "zh": "所以我們整體觀察到的是,有量縮價值",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:09:03",
+   "start": 543.32,
+   "end": 548.44,
+   "zh": "大該北溫跟南冷的個案表現",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:09:08",
+   "start": 548.64,
+   "end": 552.72,
+   "zh": "那我們認為,就是2027年放年的時候",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:09:12",
+   "start": 552.72,
+   "end": 560.72,
+   "zh": "今年央行預估2026年的全年經濟增長率是來到13.5%",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:09:20",
+   "start": 560.72,
+   "end": 564.72,
+   "zh": "明年的話還是有7.08%",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:09:24",
+   "start": 564.72,
+   "end": 569.72,
+   "zh": "所以再加上央行有信用鬆綁之後",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:09:29",
+   "start": 569.72,
+   "end": 573.72,
+   "zh": "我們預計部分的資金會流入到股市",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:09:33",
+   "start": 573.72,
+   "end": 576.72,
+   "zh": "帶動了中高總價的一個買氣",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:09:36",
+   "start": 576.72,
+   "end": 579.72,
+   "zh": "所以我們認為在2027年的市場",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:09:39",
+   "start": 579.72,
+   "end": 585.2,
+   "zh": "YunganZou 村 Shaw GongYingChunBao",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:09:45",
+   "start": 585.36,
+   "end": 590.04,
+   "zh": "OK 最後也是我心裡很想要說的是",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:09:50",
+   "start": 590.04,
+   "end": 591.58,
+   "zh": "YiWen 或是有什麼問題",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:09:51",
+   "start": 591.84,
+   "end": 592.34,
+   "zh": "謝謝",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:09:55",
+   "start": 595.23,
+   "end": 596.75,
+   "zh": "今天的經營團隊的分享",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:09:56",
+   "start": 596.75,
+   "end": 597.79,
+   "zh": "接下來是",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:09:57",
+   "start": 597.79,
+   "end": 600.09,
+   "zh": "如果現場法人有問題",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:10:00",
+   "start": 600.09,
+   "end": 602.03,
+   "zh": "可以直接打開面前的麥克風",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:10:02",
+   "start": 602.03,
+   "end": 602.79,
+   "zh": "直接提問",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:10:02",
+   "start": 602.79,
+   "end": 603.29,
+   "zh": "謝謝",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:10:51",
+   "start": 651.38,
+   "end": 652.28,
+   "zh": "那我問一個問題",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:10:52",
+   "start": 652.28,
+   "end": 653.82,
+   "zh": "每一年有沒有新一位",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:10:57",
+   "start": 657.14,
+   "end": 658.68,
+   "zh": "我們還是會",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:10:58",
+   "start": 658.68,
+   "end": 660.48,
+   "zh": "當然我們就是剛剛有說",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:00",
+   "start": 660.48,
+   "end": 662.02,
+   "zh": "我們有一個就是",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:02",
+   "start": 662.02,
+   "end": 664.32,
+   "zh": "基本的門檻就是5塊錢這樣子",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:04",
+   "start": 664.32,
+   "end": 666.62,
+   "zh": "那至於會不會多扒的話",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:06",
+   "start": 666.62,
+   "end": 668.42,
+   "zh": "我們也會跟就是",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:08",
+   "start": 668.42,
+   "end": 670.42,
+   "zh": "董事會這邊要做爭取",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:10",
+   "start": 670.42,
+   "end": 672.42,
+   "zh": "但是理論上",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:12",
+   "start": 672.42,
+   "end": 674.42,
+   "zh": "我們會爭取",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:14",
+   "start": 674.42,
+   "end": 676.42,
+   "zh": "有競爭力的",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:16",
+   "start": 676.42,
+   "end": 678.42,
+   "zh": "直率率的",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:18",
+   "start": 678.42,
+   "end": 680.42,
+   "zh": "所以有機會",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:20",
+   "start": 680.42,
+   "end": 685.71,
+   "zh": "你好",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:25",
+   "start": 685.71,
+   "end": 687.71,
+   "zh": "請問一下你們對於明年",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:27",
+   "start": 687.71,
+   "end": 689.71,
+   "zh": "特別是",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:29",
+   "start": 689.71,
+   "end": 691.71,
+   "zh": "台灣的法律環境",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:31",
+   "start": 691.71,
+   "end": 693.71,
+   "zh": "是有不少的",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:33",
+   "start": 693.71,
+   "end": 695.71,
+   "zh": "市場可以跟我們分享",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:35",
+   "start": 695.71,
+   "end": 697.71,
+   "zh": "另外對於",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:37",
+   "start": 697.71,
+   "end": 699.71,
+   "zh": "政策上的總保",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:39",
+   "start": 699.71,
+   "end": 706.11,
+   "zh": "因為我剛有跟大家稍微介紹一下",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:46",
+   "start": 706.11,
+   "end": 712.97,
+   "zh": "我們的觀眾認為2027年最壞的情況已經過去了",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:52",
+   "start": 712.97,
+   "end": 716.81,
+   "zh": "2027年應該會呈現溫和不舒的狀況",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:11:56",
+   "start": 716.81,
+   "end": 720.61,
+   "zh": "央行鬆綁的部分大家可以看到",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:12:00",
+   "start": 720.61,
+   "end": 724.79,
+   "zh": "高價住宅的時候購屋貸款都可以提高",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:12:04",
+   "start": 724.79,
+   "end": 728.71,
+   "zh": "甚至也放寬了豪宅門檻",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:12:08",
+   "start": 728.71,
+   "end": 740.71,
+   "zh": "YangBei TaiShanFuDa WenZaiZhenHuan JingMaoWu",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:12:37",
+   "start": 757.71,
+   "end": 759.83,
+   "zh": "Lenny Li 新盛ante lö Central",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:12:40",
+   "start": 760.03,
+   "end": 760.71,
+   "zh": "RingV genes",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:12:40",
+   "start": 760.71,
+   "end": 762.35,
+   "zh": "eingW JB 羅文格",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:12:42",
+   "start": 762.55,
+   "end": 764.57,
+   "zh": "〔羅文格",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:12:44",
+   "start": 764.63,
+   "end": 765.21,
+   "zh": "être屏 идеal〕",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:12:45",
+   "start": 765.43,
+   "end": 767.51,
+   "zh": "現在主要是在三十幾瓶左右",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:12:47",
+   "start": 767.79,
+   "end": 769.93,
+   "zh": "這一瓶",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:12:50",
+   "start": 770.13,
+   "end": 772.91,
+   "zh": "二十幾瓶的話也是要銷售",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:12:52",
+   "start": 772.91,
+   "end": 777.77,
+   "zh": "會有較 Kelley",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:12:57",
+   "start": 777.77,
+   "end": 778.77,
+   "zh": "awning",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:12:58",
+   "start": 778.77,
+   "end": 779.67,
+   "zh": "Allure  Ł-S Baker",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:12:59",
+   "start": 779.67,
+   "end": 782.63,
+   "zh": "宇🤘",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:13:02",
+   "start": 782.91,
+   "end": 783.53,
+   "zh": "排然後",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:13:03",
+   "start": 783.53,
+   "end": 785.39,
+   "zh": "海ivo erecht",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:13:05",
+   "start": 785.39,
+   "end": 786.17,
+   "zh": "當",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:13:06",
+   "start": 786.17,
+   "end": 794.77,
+   "zh": "ThirtyFive YouYens2013.8.1",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:13:17",
+   "start": 797.59,
+   "end": 806.29,
+   "zh": "二十六瓶",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:13:28",
+   "start": 808.43,
+   "end": 814.89,
+   "zh": "二十六瓶",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:13:36",
+   "start": 816.17,
+   "end": 826.17,
+   "zh": "YangBei TaiShanFuDa WenZaiZhenHuan YangBei TaiShanFuDa WenZaiZhenHuan",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:14:06",
+   "start": 846.17,
+   "end": 872.77,
+   "zh": "SheriffO Как Construction G às Com urged to we crush the floor with 1.5 Lucre challenge, the washing times will be able to expand automatically.",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:14:32",
+   "start": 872.77,
+   "end": 880.77,
+   "zh": "你覺得在6度零的環境下 會不會是在燒焙的部分?",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:14:40",
+   "start": 880.77,
+   "end": 890.19,
+   "zh": "中高價有一個區別嗎?",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:14:50",
+   "start": 890.19,
+   "end": 892.19,
+   "zh": "我覺得還是會差",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:14:52",
+   "start": 892.19,
+   "end": 896.19,
+   "zh": "第一個當然還是要看區域",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:14:56",
+   "start": 896.19,
+   "end": 901.19,
+   "zh": "每個區域是有不同的價格",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:15:01",
+   "start": 901.19,
+   "end": 903.19,
+   "zh": "郭婷筠 團隊主持人 郭婷筠",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:15:32",
+   "start": 932.47,
+   "end": 934.47,
+   "zh": "張P會不會先下單?",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:15:34",
+   "start": 934.47,
+   "end": 937.47,
+   "zh": "我們覺得會量可能會先",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:15:37",
+   "start": 937.47,
+   "end": 940.47,
+   "zh": "然後價格可能還是會再就是",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:15:40",
+   "start": 940.47,
+   "end": 942.47,
+   "zh": "可能就看個案這樣子",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:15:42",
+   "start": 942.47,
+   "end": 945.47,
+   "zh": "要看基地的條件然後基地位置",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:15:45",
+   "start": 945.47,
+   "end": 947.47,
+   "zh": "然後還要看各個就是",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:15:47",
+   "start": 947.47,
+   "end": 949.47,
+   "zh": "建商的品牌的能力這樣子",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:15:49",
+   "start": 949.47,
+   "end": 950.47,
+   "zh": "對",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:15:50",
+   "start": 950.47,
+   "end": 951.47,
+   "zh": "好的謝謝",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:15:54",
+   "start": 954.47,
+   "end": 955.47,
+   "zh": "你好那個",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:15:55",
+   "start": 955.47,
+   "end": 957.47,
+   "zh": "是想請教客座就是因為",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:15:57",
+   "start": 957.47,
+   "end": 960.47,
+   "zh": "雖然就是央行方寬的這個",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:16:00",
+   "start": 960.47,
+   "end": 990.47,
+   "zh": "TaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiTaiT",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:16:30",
+   "start": 990.47,
+   "end": 1019.47,
+   "zh": "台中市場運推按量比較多,所以供給需求方面,量比較多,所以選擇性就比較多。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:17:00",
+   "start": 1020.47,
+   "end": 1036.47,
+   "zh": "YanBeipetitou WerenWu",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:17:30",
+   "start": 1050.47,
+   "end": 1052.47,
+   "zh": "YangBei TaiShanFuDa WenZaiZhenHuan JingMaoWu",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:17:52",
+   "start": 1072.47,
+   "end": 1089.27,
+   "zh": "啊你的廣告",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:18:22",
+   "start": 1102.47,
+   "end": 1117.85,
+   "zh": "創界上的信息標籤在這段影片中表達了界限-提出農生實現過程-使你常見的期望 只是博士活動",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:18:37",
+   "start": 1117.85,
+   "end": 1127.13,
+   "zh": "想提及農產生活-從畢竟網路不限制的編號有EG sail examining tool page 廠商出現的內容",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:18:47",
+   "start": 1127.13,
+   "end": 1129.13,
+   "zh": "掛台 maybe doimg",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:18:52",
+   "start": 1132.03,
+   "end": 1137.09,
+   "zh": "回答 read",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:18:57",
+   "start": 1137.43,
+   "end": 1139.43,
+   "zh": "以上的路線",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:19:03",
+   "start": 1143.07,
+   "end": 1144.79,
+   "zh": "EPS",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:19:06",
+   "start": 1146.27,
+   "end": 1148.57,
+   "zh": "去對我們原來的客戶",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:19:08",
+   "start": 1148.65,
+   "end": 1151.55,
+   "zh": "會受到限制",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:19:12",
+   "start": 1152.99,
+   "end": 1154.75,
+   "zh": "戴款的程度",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:19:14",
+   "start": 1154.81,
+   "end": 1156.09,
+   "zh": "就可以使用",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:19:16",
+   "start": 1156.09,
+   "end": 1158.09,
+   "zh": "Sona",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:20:22",
+   "start": 1222.74,
+   "end": 1239.42,
+   "zh": "YiYiJingYingDunHuaDouGeng SongYongLu ZhengDaXinDian YangBei TaiShanFuDa WenZaiZhenHuanHan JingMaoWu",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:20:39",
+   "start": 1239.42,
+   "end": 1251.29,
+   "zh": "YiYiDunHuanHan SongYongLu ZhengDaXinDian YangBei TaiShanFuDa WenZaiZhenHuanHan JingMaoWu",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:20:51",
+   "start": 1251.29,
+   "end": 1254.97,
+   "zh": "我們應該是說我們原來包括就是舉個例子",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:20:54",
+   "start": 1254.97,
+   "end": 1256.29,
+   "zh": "我們鄭大新電案",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:20:56",
+   "start": 1256.61,
+   "end": 1261.17,
+   "zh": "它裡面的話主要的推的產品也都是26到30",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:01",
+   "start": 1261.45,
+   "end": 1262.65,
+   "zh": "這個品數主要",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:02",
+   "start": 1262.65,
+   "end": 1264.69,
+   "zh": "但是我們也有推51瓶的",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:04",
+   "start": 1264.85,
+   "end": 1266.97,
+   "zh": "因為我們就是鄭大新電案的話",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:06",
+   "start": 1266.97,
+   "end": 1270.33,
+   "zh": "它那個是兩邊它是有合案有關節的",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:10",
+   "start": 1270.33,
+   "end": 1271.29,
+   "zh": "然後面活",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:11",
+   "start": 1271.45,
+   "end": 1274.05,
+   "zh": "那我們也有規劃就是比較大品數的",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:14",
+   "start": 1274.05,
+   "end": 1275.73,
+   "zh": "比方說就是51瓶的",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:15",
+   "start": 1275.77,
+   "end": 1278.25,
+   "zh": "但這個就是產品量就相對比較小",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:18",
+   "start": 1278.45,
+   "end": 1279.81,
+   "zh": "主力的產品的話",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:19",
+   "start": 1279.81,
+   "end": 1282.73,
+   "zh": "Pam Celina happened to be rich at the moment.",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:22",
+   "start": 1282.73,
+   "end": 1285.99,
+   "zh": "E.G. ETM",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:25",
+   "start": 1285.99,
+   "end": 1288.59,
+   "zh": "E.G. ETM",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:51",
+   "start": 1311.24,
+   "end": 1313.82,
+   "zh": "紅妍唯一的小螇溝 slab也好",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:53",
+   "start": 1313.82,
+   "end": 1315.72,
+   "zh": "紅妍的樣子",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:55",
+   "start": 1315.72,
+   "end": 1318.22,
+   "zh": "紅妍挽著女兒很重要 fake crush",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:21:58",
+   "start": 1318.22,
+   "end": 1320.12,
+   "zh": "紅妍輁き幅",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:22:00",
+   "start": 1320.12,
+   "end": 1322.6,
+   "zh": "紅妍就像好像真的",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:22:02",
+   "start": 1322.6,
+   "end": 1324.6,
+   "zh": "強的女子",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:22:04",
+   "start": 1324.6,
+   "end": 1325.7,
+   "zh": "英俊",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:22:05",
+   "start": 1325.7,
+   "end": 1326.46,
+   "zh": "女人",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:22:06",
+   "start": 1326.46,
+   "end": 1327.86,
+   "zh": "然後 sewing",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:22:07",
+   "start": 1327.86,
+   "end": 1329.56,
+   "zh": "紅妍全是obt",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:22:09",
+   "start": 1329.56,
+   "end": 1330.82,
+   "zh": "紅妍練習",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:22:10",
+   "start": 1330.82,
+   "end": 1332.3,
+   "zh": "用自己的集體",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:22:12",
+   "start": 1332.3,
+   "end": 1333.78,
+   "zh": "關注",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:22:13",
+   "start": 1333.78,
+   "end": 1335.0,
+   "zh": "用自己的包包",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:22:15",
+   "start": 1335.0,
+   "end": 1348.72,
+   "zh": "使用上法 roman",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:22:28",
+   "start": 1348.72,
+   "end": 1349.94,
+   "zh": "用自己的箱",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:22:29",
+   "start": 1349.94,
+   "end": 1351.08,
+   "zh": "威風",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:22:31",
+   "start": 1351.08,
+   "end": 1352.08,
+   "zh": "向右轉",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:22:32",
+   "start": 1352.08,
+   "end": 1362.08,
+   "zh": "FuDaFuDaFuDaFuDaFuDaFuDaFuDa",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:23:08",
+   "start": 1388.77,
+   "end": 1415.11,
+   "zh": "FuDaGeng AnHeDouGeng SongYongLu",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:23:35",
+   "start": 1415.11,
+   "end": 1427.99,
+   "zh": "SongYongLu An跟 YangBei DaXinDian YangBei DaXinDian",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:23:47",
+   "start": 1427.99,
+   "end": 1429.99,
+   "zh": "回復您剛的問題",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:23:49",
+   "start": 1429.99,
+   "end": 1430.99,
+   "zh": "就是說",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:23:50",
+   "start": 1430.99,
+   "end": 1431.99,
+   "zh": "SongYongLu案的話",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:23:51",
+   "start": 1431.99,
+   "end": 1433.99,
+   "zh": "它是在現役計劃區",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:23:53",
+   "start": 1433.99,
+   "end": 1435.99,
+   "zh": "我們就是對這個產品就是",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:23:55",
+   "start": 1435.99,
+   "end": 1438.99,
+   "zh": "因為它現在現役計劃區退的案子",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:23:58",
+   "start": 1438.99,
+   "end": 1439.99,
+   "zh": "已經就是",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:23:59",
+   "start": 1439.99,
+   "end": 1441.99,
+   "zh": "就是基本上就很少",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:24:01",
+   "start": 1441.99,
+   "end": 1442.99,
+   "zh": "這樣子",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:24:02",
+   "start": 1442.99,
+   "end": 1445.99,
+   "zh": "再加上它的基地條件非常的好",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:24:05",
+   "start": 1445.99,
+   "end": 1448.99,
+   "zh": "就像我說它是面對公園",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:24:08",
+   "start": 1448.99,
+   "end": 1450.99,
+   "zh": "就三千坪的這個SongYongLu公園",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:24:10",
+   "start": 1450.99,
+   "end": 1451.99,
+   "zh": "然後又是第一排",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:24:11",
+   "start": 1451.99,
+   "end": 1454.99,
+   "zh": "它擁有這個擁有凍聚這樣子",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:24:14",
+   "start": 1454.99,
+   "end": 1455.99,
+   "zh": "永久的凍聚",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:24:15",
+   "start": 1455.99,
+   "end": 1457.99,
+   "zh": "KouHuaZaD proveYaXinDiaru",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:24:17",
+   "start": 1457.99,
+   "end": 1459.65,
+   "zh": "KouHua larger",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:24:19",
+   "start": 1459.83,
+   "end": 1474.15,
+   "zh": "KouHua larger",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:24:40",
+   "start": 1480.15,
+   "end": 1481.97,
+   "zh": "高瀋 confident 高瀋 4'd destiny 高瀋 8' beleza人畢生",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:24:41",
+   "start": 1481.97,
+   "end": 1482.75,
+   "zh": "高瀋 4' already heard�稱 première",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:24:50",
+   "start": 1490.25,
+   "end": 1492.95,
+   "zh": "加密 hadji 加密 MrSe ば Ο",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:24:53",
+   "start": 1493.91,
+   "end": 1495.13,
+   "zh": "達瀋 意 earrings yin",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:24:58",
+   "start": 1498.81,
+   "end": 1500.11,
+   "zh": "高瀋 impose a",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:25:00",
+   "start": 1500.61,
+   "end": 1501.51,
+   "zh": "低谷",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:25:01",
+   "start": 1501.75,
+   "end": 1502.87,
+   "zh": "高瀋 4 D",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:25:03",
+   "start": 1503.61,
+   "end": 1504.65,
+   "zh": "高瀋 4 D",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:25:05",
+   "start": 1505.61,
+   "end": 1506.77,
+   "zh": "高瀋 4 THE",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:25:07",
+   "start": 1507.15,
+   "end": 1507.89,
+   "zh": "GengA",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:25:08",
+   "start": 1508.31,
+   "end": 1509.07,
+   "zh": "S лиш",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:25:09",
+   "start": 1509.07,
+   "end": 1544.83,
+   "zh": "Vault of Trophies",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:25:44",
+   "start": 1544.83,
+   "end": 1547.83,
+   "zh": "華固與鎮大集團合作",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:26:16",
+   "start": 1576.33,
+   "end": 1579.39,
+   "zh": "Weonesha Wei Ning",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:26:19",
+   "start": 1579.39,
+   "end": 1582.57,
+   "zh": "essentially, at KU math quin",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:26:22",
+   "start": 1582.57,
+   "end": 1583.71,
+   "zh": "we've general planning",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:26:23",
+   "start": 1583.93,
+   "end": 1589.55,
+   "zh": "so we'll be building our own",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:26:29",
+   "start": 1589.71,
+   "end": 1592.01,
+   "zh": "medical laboratories",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:26:32",
+   "start": 1592.05,
+   "end": 1595.21,
+   "zh": "We carbon nanom slapped",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:26:35",
+   "start": 1595.51,
+   "end": 1598.17,
+   "zh": "Pneumography",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:26:38",
+   "start": 1598.17,
+   "end": 1600.05,
+   "zh": "with our dong",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:26:40",
+   "start": 1600.19,
+   "end": 1600.83,
+   "zh": "so",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:26:40",
+   "start": 1600.83,
+   "end": 1604.33,
+   "zh": "we can develop spreads",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:26:44",
+   "start": 1604.33,
+   "end": 1606.19,
+   "zh": "口誤oEVA party",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:26:46",
+   "start": 1606.19,
+   "end": 1607.33,
+   "zh": "口誤 oEVA party",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:26:47",
+   "start": 1607.43,
+   "end": 1609.29,
+   "zh": "口誤 oEVA Gog startups",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:26:49",
+   "start": 1609.33,
+   "end": 1611.11,
+   "zh": "口誤 oEVA的人",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:26:51",
+   "start": 1611.11,
+   "end": 1626.05,
+   "zh": "口誤 oEVA",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:27:06",
+   "start": 1626.25,
+   "end": 1627.47,
+   "zh": "口誤 oEVA",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:27:09",
+   "start": 1629.67,
+   "end": 1640.11,
+   "zh": "Zhengda Group",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:27:45",
+   "start": 1665.14,
+   "end": 1667.1,
+   "zh": "通常我們在做開發案子的時候",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:27:47",
+   "start": 1667.1,
+   "end": 1670.46,
+   "zh": "至少都一定會有估一定的利潤率",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:27:50",
+   "start": 1670.46,
+   "end": 1676.54,
+   "zh": "差不多我們都至少有抓到15%-18%",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:27:56",
+   "start": 1676.54,
+   "end": 1680.68,
+   "zh": "那平常呢? 平常多少?",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:28:00",
+   "start": 1680.68,
+   "end": 1686.84,
+   "zh": "造價這幾年來真的是有變比較高",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:28:06",
+   "start": 1686.84,
+   "end": 1689.52,
+   "zh": "但是因為這個案子的時候",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:28:09",
+   "start": 1689.52,
+   "end": 1693.06,
+   "zh": "我們現在還在規劃",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:28:13",
+   "start": 1693.06,
+   "end": 1696.04,
+   "zh": "等於是說我們還有在造價的部分",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:28:16",
+   "start": 1696.04,
+   "end": 1719.06,
+   "zh": "Maru Xuxi?",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:29:01",
+   "start": 1741.02,
+   "end": 1749.55,
+   "zh": "華固復領阻 復正安葬扶 motives",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:29:09",
+   "start": 1749.55,
+   "end": 1755.15,
+   "zh": "太商福大案~~~~",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:29:40",
+   "start": 1780.8,
+   "end": 1792.14,
+   "zh": "唐與剛P上網lusion",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:29:52",
+   "start": 1792.14,
+   "end": 1810.68,
+   "zh": "唐與剛P上網lusion",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:30:23",
+   "start": 1823.04,
+   "end": 1828.7,
+   "zh": "鄭大廷戀愛是有分回的部分",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:30:28",
+   "start": 1828.7,
+   "end": 1831.78,
+   "zh": "那上面這個總消息就是我們分回的部分",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:30:31",
+   "start": 1831.78,
+   "end": 1833.12,
+   "zh": "是",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:30:33",
+   "start": 1833.12,
+   "end": 1837.28,
+   "zh": "那個550就是我們分回的部分",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:30:37",
+   "start": 1837.28,
+   "end": 1837.88,
+   "zh": "對",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:30:37",
+   "start": 1837.88,
+   "end": 1842.42,
+   "zh": "那回應您剛說就是毛利率的部分",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:30:42",
+   "start": 1842.42,
+   "end": 1845.48,
+   "zh": "那我們預計",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:30:45",
+   "start": 1845.48,
+   "end": 1848.92,
+   "zh": "就是預估的話應該會跟這個",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:30:48",
+   "start": 1848.92,
+   "end": 1851.52,
+   "zh": "應該會差不多",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:30:51",
+   "start": 1851.52,
+   "end": 1883.54,
+   "zh": "這樣子",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:31:41",
+   "start": 1901.33,
+   "end": 1903.33,
+   "zh": "YiMing 江淑玲",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:31:43",
+   "start": 1903.33,
+   "end": 1905.33,
+   "zh": "YiMing 江淑玲",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:31:47",
+   "start": 1907.33,
+   "end": 1944.19,
+   "zh": "Wushuang Wpertları",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:32:25",
+   "start": 1945.01,
+   "end": 1955.01,
+   "zh": "WuShuangWuZhuang",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:32:35",
+   "start": 1955.01,
+   "end": 1973.2,
+   "zh": "Q1.你與Q1.你與蟲哥在簽證之前解約的時候在這段時間有吻過嗎?",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:32:54",
+   "start": 1974.2,
+   "end": 1979.2,
+   "zh": "Q1.你與蟲哥在簽證之前解約的時候在這段時間有吻過嗎?",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:33:20",
+   "start": 2000.18,
+   "end": 2013.46,
+   "zh": "DunHuaDouGeng SongYongLu ZhengDaXinDian YangBei TaiShanFuDa WenZaiZhenHuan YuZheng",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:33:33",
+   "start": 2013.46,
+   "end": 2019.98,
+   "zh": "YangBei TaiShanFuDa WenZaiZhenHuan YuZheng",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:33:39",
+   "start": 2019.98,
+   "end": 2024.98,
+   "zh": "客戶維持母女之間的婚約",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:33:44",
+   "start": 2024.98,
+   "end": 2028.98,
+   "zh": "當然還是要看客戶的自己的狀況",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:33:48",
+   "start": 2028.98,
+   "end": 2033.98,
+   "zh": "回歸到客戶自己的本身上",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:33:53",
+   "start": 2033.98,
+   "end": 2052.04,
+   "zh": "想請問一下 明年有推三個案子",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:34:12",
+   "start": 2052.04,
+   "end": 2057.04,
+   "zh": "峰會跟婦權都是在明年預計在Q4完工",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:34:17",
+   "start": 2057.04,
+   "end": 2060.04,
+   "zh": "想問公司這邊有沒有一個",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:34:20",
+   "start": 2060.04,
+   "end": 2069.76,
+   "zh": "你預計明年會認多少比例的目標 或是以公司過往的經驗來看 如果在第四季完工 會有多少成本?",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:35:01",
+   "start": 2101.56,
+   "end": 2127.0,
+   "zh": "華固 FY22 FY23 FY24 AnHeDouGeng SongYongLu ZhengDaXinDian YangBei TaiShanFuDa WenZaiZhenHuan JingMaoWu",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:35:27",
+   "start": 2127.0,
+   "end": 2146.65,
+   "zh": "那創會委員區的部分 賣的進度 如果以明年這樣推過去的話 會往上到哪裡 銷售力會繼續往上嗎",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:35:46",
+   "start": 2146.65,
+   "end": 2160.03,
+   "zh": "我們現在都持續 都還有在做銷售 但是因為廠辦的話 客戶比較會傾向與他結構體更完整的時候",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:36:00",
+   "start": 2160.03,
+   "end": 2173.03,
+   "zh": "華固FY22 FY23 FY24 EPS DunHuaDouGeng SongYongLu",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:36:13",
+   "start": 2173.03,
+   "end": 2181.03,
+   "zh": "華固FY23 FY24 EPS DunHuaDouGeng SongYongLu",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:36:21",
+   "start": 2181.03,
+   "end": 2203.03,
+   "zh": "華固分開為兩棟,現在開放為分層銷售,希望可以保留一部分是整棟銷售或是半棟。",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:36:43",
+   "start": 2203.03,
+   "end": 2206.61,
+   "zh": "Beishake seriously",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:36:46",
+   "start": 2206.61,
+   "end": 2209.25,
+   "zh": "product stage",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:36:49",
+   "start": 2209.25,
+   "end": 2213.09,
+   "zh": "fashion market",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:36:53",
+   "start": 2213.09,
+   "end": 2227.7,
+   "zh": "市場體驗",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:37:07",
+   "start": 2227.7,
+   "end": 2231.04,
+   "zh": "市傳媒體驗",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:37:11",
+   "start": 2231.04,
+   "end": 2238.36,
+   "zh": "、지를 vrij",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:37:18",
+   "start": 2238.36,
+   "end": 2242.64,
+   "zh": "AliExpress",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:37:22",
+   "start": 2242.64,
+   "end": 2246.25,
+   "zh": "大家好,我是呂醫師YingYang",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:37:26",
+   "start": 2246.35,
+   "end": 2249.95,
+   "zh": "我想在時代中,我的客戶們都是褪色,",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:37:30",
+   "start": 2250.01,
+   "end": 2252.19,
+   "zh": "是在臨月爸,",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:37:32",
+   "start": 2252.21,
+   "end": 2256.33,
+   "zh": "他們進化到 Service 的食品的角度,",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:37:36",
+   "start": 2256.39,
+   "end": 2260.43,
+   "zh": "然後出去從醫院用服裝到哪一方面,",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:37:40",
+   "start": 2260.51,
+   "end": 2262.15,
+   "zh": "他們的odor inputs",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:37:42",
+   "start": 2262.69,
+   "end": 2264.67,
+   "zh": "就是 frying pan cake,",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:37:44",
+   "start": 2264.71,
+   "end": 2266.27,
+   "zh": "或一些� smartphones,",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:37:46",
+   "start": 2266.31,
+   "end": 2269.89,
+   "zh": "即是一些藍色的碳化合體,",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:37:49",
+   "start": 2269.95,
+   "end": 2271.25,
+   "zh": "這些都是我們的 mailbox",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:37:51",
+   "start": 2271.25,
+   "end": 2277.25,
+   "zh": "時代之地,他就是有談吐,後來我們還是以整棟出售",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:38:01",
+   "start": 2281.94,
+   "end": 2286.94,
+   "zh": "我們的產品的話,最主要還是要看,如果是住宅的話,大部分都還是會有售",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:38:07",
+   "start": 2287.94,
+   "end": 2290.94,
+   "zh": "住宅的部分的話,大部分都還是會有售",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:38:11",
+   "start": 2291.94,
+   "end": 2294.94,
+   "zh": "辦公室的話,可能就是要看",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:38:14",
+   "start": 2294.94,
+   "end": 2317.5,
+   "zh": "陳慧媛說要未來會是年底的節奏,會跟時代之地差不多嗎?",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:38:55",
+   "start": 2335.5,
+   "end": 2341.78,
+   "zh": "歧視範 SchlunderD ceremonies",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:01",
+   "start": 2341.94,
+   "end": 2342.62,
+   "zh": "《望 voyage 》",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:02",
+   "start": 2342.86,
+   "end": 2343.3,
+   "zh": "《望 voyage 》",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:03",
+   "start": 2343.34,
+   "end": 2343.62,
+   "zh": "《望 expedition 》",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:03",
+   "start": 2343.62,
+   "end": 2344.18,
+   "zh": "《望 noun》",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:04",
+   "start": 2344.54,
+   "end": 2345.38,
+   "zh": "《望 extreme Royal Pas de вдруг》",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:05",
+   "start": 2345.38,
+   "end": 2347.7,
+   "zh": "紫密孬孬",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:07",
+   "start": 2347.7,
+   "end": 2348.38,
+   "zh": "《望 succession 》",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:08",
+   "start": 2348.38,
+   "end": 2349.02,
+   "zh": "《望วย bubbling 》",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:09",
+   "start": 2349.02,
+   "end": 2349.86,
+   "zh": "《望",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:10",
+   "start": 2350.58,
+   "end": 2351.7,
+   "zh": "勌�트救潤每日wear教授acco》",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:11",
+   "start": 2351.7,
+   "end": 2352.02,
+   "zh": "《望",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:12",
+   "start": 2352.62,
+   "end": 2356.94,
+   "zh": "� Mo hoger weekend 15會國最棒的友研liner高層》",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:16",
+   "start": 2356.94,
+   "end": 2357.38,
+   "zh": "《望",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:17",
+   "start": 2357.42,
+   "end": 2357.62,
+   "zh": "勆",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:19",
+   "start": 2359.18,
+   "end": 2360.08,
+   "zh": "勤",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:20",
+   "start": 2360.08,
+   "end": 2363.08,
+   "zh": "galeraUYouuuuuu",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:23",
+   "start": 2363.08,
+   "end": 2373.6,
+   "zh": "麻 integrate",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:33",
+   "start": 2373.6,
+   "end": 2374.1,
+   "zh": "dunhuangdunhuang",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:34",
+   "start": 2374.1,
+   "end": 2374.6,
+   "zh": "dunhuangdunhuang",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:35",
+   "start": 2375.76,
+   "end": 2376.36,
+   "zh": "DunhuangDunhuang",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:36",
+   "start": 2376.36,
+   "end": 2385.36,
+   "zh": "吹蕭費用 雖然我的單價可能會賣得比較高 但同時我的一些費用也會增加",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:39:45",
+   "start": 2385.36,
+   "end": 2415.55,
+   "zh": "考量的時候 資金回收成本的速度的時候 我們還是比較傾向於一整棟的時候把它售出",
+   "en": null
+  },
+  {
+   "speaker": "發言人",
+   "ts": "00:40:15",
+   "start": 2415.55,
+   "end": 2417.55,
+   "zh": "DunHuaDouGeng SongYongLu ZhengDaXinDian YangBei TaiShanFuDa WenZaiZhenHuan JingMaoWu",
+   "en": null
+  }
+ ],
+ "pipeline": {
+  "prompt": "華固法說會。FY22、FY23、FY24、FY25、EPS、DunHuaDouGeng、AnHeDouGeng、SongYongLu、ZhengDaXinDian、YangBei、TaiShanFuDa、CSC、B3。",
+  "hotwords": "華固 FY22 FY23 FY24 FY25 EPS DunHuaDouGeng AnHeDouGeng SongYongLu ZhengDaXinDian YangBei TaiShanFuDa WenZaiZhenHuanHan JingMaoWuLu",
+  "opencc": "s2tw+臺->台",
+  "company_file": false,
+  "termfix_global": 17,
+  "termfix_company": 0,
+  "homophone": true,
+  "fixstats": {},
+  "dropped_segments": 34
+ },
+ "sections_meta": {
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-25T15:31:05+08:00",
+  "calls": 1,
+  "retries": 0,
+  "seconds": 6.4,
+  "in_tokens": 11811,
+  "out_tokens": 1047,
+  "financials_in": 14,
+  "financials_kept": 14,
+  "financials_dropped": [],
+  "highlights_dropped": [
+   "華固2025年營業收入為18,238,702仟元，營業毛利5（原文找不到: 2025）"
+  ],
+  "text_numbers_unverified": 0,
+  "shortfall": [
+   "重點1",
+   "問答1"
+  ]
+ },
+ "sections_note": "重點／財務／展望／問答由 AI（gemini-3.5-flash-lite）依簡報與逐字稿整理；財務與重點數字已比對原文（含億／百萬／萬／千元換算），對不上的已剔除。逐字稿為語音辨識，專有名詞可能有誤。 這次列出的項目偏少，未再重送。"
+}
