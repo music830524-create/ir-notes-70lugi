@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T05:56:40+00:00",
+ "generated_at": "2026-12-26T13:09:22+00:00",
  "sources": [
   "TWSE WebPro 影音 categoryId 148/101 的 mp4，170 為站外連結",
   "MOPS 法人說明會公告 (t100sb02_1，行事曆與簡報，不含影片)"
@@ -559,6 +559,37 @@
    "held": false,
    "has_video": false,
    "has_slides": false,
+   "transcript_status": "none",
+   "detail": null,
+   "summarized": false
+  },
+  {
+   "id": "4924-20261229",
+   "code": "4924",
+   "name": "欣厚-KY",
+   "date": "2026-12-29",
+   "time": "13:30",
+   "market": "上櫃",
+   "industry": null,
+   "host": null,
+   "host_source": null,
+   "place": "台北市中山區長安東路一段16號7樓之2(本公司會議室)",
+   "mops_summary": "2026年第三季營運成果說明",
+   "slides": {
+    "zh": "https://mopsov.twse.com.tw/nas/STR/492420261226M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/492420261226E001.pdf"
+   },
+   "video": {
+    "url": null,
+    "kind": null,
+    "source": null
+   },
+   "website": null,
+   "in_mops": true,
+   "in_twse_vod": false,
+   "held": false,
+   "has_video": false,
+   "has_slides": true,
    "transcript_status": "none",
    "detail": null,
    "summarized": false
