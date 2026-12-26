@@ -4,15 +4,15 @@
   "asr": "faster-whisper-medium",
   "llm": "gemini-3.5-flash-lite"
  },
- "generated_at": "2026-12-26T14:12:28+08:00",
+ "generated_at": "2026-12-26T21:22:48+08:00",
  "audio_duration_s": 988.7,
  "timing": {
-  "download_s": 826.8,
-  "extract_s": 1.4,
-  "glossary_s": 3.9,
-  "transcribe_s": 1.7,
+  "download_s": 716.1,
+  "extract_s": 1.0,
+  "glossary_s": 3.1,
+  "transcribe_s": 2.0,
   "postprocess_s": 0.0,
-  "total_s": 833.9
+  "total_s": 722.3
  },
  "rtf": 0.002,
  "char_count": 0,
@@ -34,10 +34,10 @@
  },
  "sections_meta": {
   "model": "gemini-3.5-flash-lite",
-  "generated_at": "2026-12-26T14:12:31+08:00",
+  "generated_at": "2026-12-26T21:22:54+08:00",
   "calls": 1,
   "retries": 0,
-  "seconds": 2.7,
+  "seconds": 5.3,
   "in_tokens": 4685,
   "out_tokens": 28,
   "financials_in": 0,
