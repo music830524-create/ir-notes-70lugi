@@ -1,5 +1,5 @@
 {
- "sum_fails": 1,
- "last_fail": "2026-12-29T11:24:19+08:00",
+ "sum_fails": 2,
+ "last_fail": "2026-12-29T18:45:50+08:00",
  "stage": "summarize"
 }
