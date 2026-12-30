@@ -2,7 +2,7 @@
  "id": "1776-20261230",
  "model": {
   "asr": "faster-whisper-medium",
-  "llm": null
+  "llm": "gemini-3.5-flash-lite"
  },
  "generated_at": "2026-12-30T20:02:19+08:00",
  "audio_duration_s": 895.0,
@@ -16,9 +16,49 @@
  },
  "rtf": 0.335,
  "char_count": 2589,
- "highlights": [],
- "financials": [],
- "outlook": [],
+ "highlights": [
+  {
+   "text": "今年一到三季的營收跟去年差異不大，但因為產品銷售組合不同，今年的毛利率較去年有比較好的表現。",
+   "ts": "00:05:25"
+  },
+  {
+   "text": "截至第三季為止，公司累計的EPS是0.69。",
+   "ts": "00:06:20"
+  }
+ ],
+ "financials": [
+  {
+   "label": "前三季累計EPS",
+   "value": "0.69",
+   "src": "逐字稿 00:06:20"
+  },
+  {
+   "label": "流動資產較去年減少",
+   "value": "8400萬元",
+   "src": "逐字稿 00:06:44"
+  },
+  {
+   "label": "流動負債減少",
+   "value": "6000萬元",
+   "src": "逐字稿 00:06:46"
+  },
+  {
+   "label": "非流動負債減少",
+   "value": "3600萬元",
+   "src": "逐字稿 00:06:49"
+  },
+  {
+   "label": "其他權益較去年減少",
+   "value": "4100萬元",
+   "src": "逐字稿 00:06:58"
+  }
+ ],
+ "outlook": [
+  {
+   "text": "2027年度研發方向將持續在環保材料和產品高值化發展策略下，以既有聚氨酯技術為基礎，拓展電子材料、綠色建材及高附加價值特殊化學品新市場。",
+   "ts": "00:07:37"
+  }
+ ],
  "qa": [],
  "transcript": [
   {
@@ -1208,5 +1248,24 @@
   "homophone": true,
   "fixstats": {},
   "dropped_segments": 0
- }
+ },
+ "sections_meta": {
+  "model": "gemini-3.5-flash-lite",
+  "generated_at": "2026-12-31T03:36:34+08:00",
+  "calls": 1,
+  "retries": 0,
+  "seconds": 3.5,
+  "in_tokens": 4081,
+  "out_tokens": 466,
+  "financials_in": 5,
+  "financials_kept": 5,
+  "financials_dropped": [],
+  "highlights_dropped": [],
+  "text_numbers_unverified": 0,
+  "shortfall": [
+   "重點2",
+   "問答0"
+  ]
+ },
+ "sections_note": "重點／財務／展望／問答由 AI（gemini-3.5-flash-lite）依簡報與逐字稿整理；財務與重點數字已比對原文（含億／百萬／萬／千元換算），對不上的已剔除。逐字稿為語音辨識，專有名詞可能有誤。 這次列出的項目偏少，未再重送。"
 }
