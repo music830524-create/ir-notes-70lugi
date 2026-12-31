@@ -125,9 +125,9 @@
    "held": true,
    "has_video": true,
    "has_slides": true,
-   "transcript_status": "pending",
-   "detail": null,
-   "summarized": false
+   "transcript_status": "done",
+   "detail": "detail/4804-20261231.json",
+   "summarized": true
   },
   {
    "id": "2705-20261231",
@@ -156,9 +156,9 @@
    "held": true,
    "has_video": true,
    "has_slides": true,
-   "transcript_status": "pending",
-   "detail": null,
-   "summarized": false
+   "transcript_status": "done",
+   "detail": "detail/2705-20261231.json",
+   "summarized": true
   },
   {
    "id": "9912-20261231",
