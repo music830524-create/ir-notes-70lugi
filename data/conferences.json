@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:56:03+00:00",
+ "generated_at": "2026-12-31T23:41:07+00:00",
  "sources": [
   "TWSE WebPro 影音 categoryId 148/101 的 mp4，170 為站外連結",
   "MOPS 法人說明會公告 (t100sb02_1，行事曆與簡報，不含影片)"
@@ -291,7 +291,7 @@
    "date": "2026-12-31",
    "time": "14:00",
    "market": "上市",
-   "industry": null,
+   "industry": "電腦及週邊設備業",
    "host": null,
    "host_source": null,
    "place": "新竹科學園區工業東四路21號1樓(本公司會議室)",
@@ -301,17 +301,18 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/305720261231E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://www.youtube.com/watch?v=AwEV1jfvkkQ",
+    "kind": "offsite",
+    "source": "twse_vod",
+    "offsite": true
    },
    "website": "https://www.promise.com/tw/IR/Service/ConferenceInfo",
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
+   "has_video": true,
    "has_slides": true,
-   "transcript_status": "none",
+   "transcript_status": "manual",
    "detail": null,
    "summarized": false
   },
@@ -582,7 +583,7 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/848720261230E001.pdf"
    },
    "video": {
-    "url": "https://www.youtube.com/watch?v=nWoFkJ-bKQM",
+    "url": "https://www.elta.com.tw/investor/investor_conference",
     "kind": "offsite",
     "source": "twse_vod",
     "offsite": true
@@ -7303,18 +7304,17 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/781220261221E001.pdf"
    },
    "video": {
-    "url": "https://www.youtube.com/watch?v=IKmzbZebvHs",
-    "kind": "offsite",
-    "source": "twse_vod",
-    "offsite": true
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://web.tmytek.com/zh-TW/investors/shareholders#legal-briefing",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
-   "transcript_status": "manual",
+   "transcript_status": "none",
    "detail": null,
    "summarized": false
   },
