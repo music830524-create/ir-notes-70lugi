@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:29:15+00:00",
+ "generated_at": "2026-12-31T17:56:03+00:00",
  "sources": [
   "TWSE WebPro 影音 categoryId 148/101 的 mp4，170 為站外連結",
   "MOPS 法人說明會公告 (t100sb02_1，行事曆與簡報，不含影片)"
@@ -229,27 +229,27 @@
    "date": "2026-12-31",
    "time": "14:00",
    "market": "上櫃",
-   "industry": null,
+   "industry": "生技醫療業",
    "host": null,
    "host_source": null,
    "place": "Teams 線上直播：https://reurl.cc/QmjEV0",
    "mops_summary": "本公司召開線上法人說明會，會中將介紹本公司115年第三季之財務及營運現況。",
    "slides": {
-    "zh": null,
-    "en": null
+    "zh": "https://mopsov.twse.com.tw/nas/STR/412020261231M001.pdf",
+    "en": "https://mopsov.twse.com.tw/nas/STR/412020261231E001.pdf"
    },
    "video": {
-    "url": null,
-    "kind": null,
-    "source": null
+    "url": "https://irconference.twse.com.tw/4120_21_20261231_ch.mp4",
+    "kind": "mp4",
+    "source": "twse_vod"
    },
    "website": null,
    "in_mops": true,
-   "in_twse_vod": false,
+   "in_twse_vod": true,
    "held": true,
-   "has_video": false,
-   "has_slides": false,
-   "transcript_status": "none",
+   "has_video": true,
+   "has_slides": true,
+   "transcript_status": "pending",
    "detail": null,
    "summarized": false
   },
@@ -3143,15 +3143,15 @@
     "en": "https://mopsov.twse.com.tw/nas/STR/672720261228E002.pdf"
    },
    "video": {
-    "url": "https://irconference.twse.com.tw/6727_9_20261228_ch.mp4",
-    "kind": "mp4",
-    "source": "twse_vod"
+    "url": null,
+    "kind": null,
+    "source": null
    },
    "website": "https://www.asiametalinc.com/",
    "in_mops": true,
-   "in_twse_vod": true,
+   "in_twse_vod": false,
    "held": true,
-   "has_video": true,
+   "has_video": false,
    "has_slides": true,
    "transcript_status": "done",
    "detail": "detail/6727-20261228.json",
